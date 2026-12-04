@@ -1,0 +1,256 @@
+L 12/04/2026 - 00:00:11: [mapchooser.amxx] Vote: Voting for the nextmap started
+L 12/04/2026 - 00:00:26: [mapchooser.amxx] Vote: Voting for the nextmap finished. The nextmap will be cs_siege
+L 12/04/2026 - 00:02:20: -------- Mapchange to cs_siege --------
+L 12/04/2026 - 00:02:20: [AMXX] Failed to open dictionary file: cstrike/addons/amxmodx/data/lang/rmlang.txt
+L 12/04/2026 - 00:20:20: [mapchooser.amxx] Vote: Voting for the nextmap started
+L 12/04/2026 - 00:20:35: [mapchooser.amxx] Vote: Voting for the nextmap finished. The nextmap will be de_cbble
+L 12/04/2026 - 00:22:29: -------- Mapchange to de_cbble --------
+L 12/04/2026 - 00:22:29: [AMXX] Failed to open dictionary file: cstrike/addons/amxmodx/data/lang/rmlang.txt
+L 12/04/2026 - 00:40:28: [mapchooser.amxx] Vote: Voting for the nextmap started
+L 12/04/2026 - 00:40:43: [mapchooser.amxx] Vote: Voting for the nextmap finished. The nextmap will be de_dust
+L 12/04/2026 - 00:42:37: -------- Mapchange to de_dust --------
+L 12/04/2026 - 00:42:37: [AMXX] Failed to open dictionary file: cstrike/addons/amxmodx/data/lang/rmlang.txt
+L 12/04/2026 - 01:00:36: [mapchooser.amxx] Vote: Voting for the nextmap started
+L 12/04/2026 - 01:00:51: [mapchooser.amxx] Vote: Voting for the nextmap finished. The nextmap will be cs_747
+L 12/04/2026 - 01:02:45: -------- Mapchange to cs_747 --------
+L 12/04/2026 - 01:02:45: [AMXX] Failed to open dictionary file: cstrike/addons/amxmodx/data/lang/rmlang.txt
+L 12/04/2026 - 01:20:45: [mapchooser.amxx] Vote: Voting for the nextmap started
+L 12/04/2026 - 01:21:00: [mapchooser.amxx] Vote: Voting for the nextmap finished. The nextmap will be de_prodigy
+L 12/04/2026 - 01:22:54: -------- Mapchange to de_prodigy --------
+L 12/04/2026 - 01:22:54: [AMXX] Failed to open dictionary file: cstrike/addons/amxmodx/data/lang/rmlang.txt
+L 12/04/2026 - 01:40:53: [mapchooser.amxx] Vote: Voting for the nextmap started
+L 12/04/2026 - 01:41:08: [mapchooser.amxx] Vote: Voting for the nextmap finished. The nextmap will be cs_assault
+L 12/04/2026 - 01:43:02: -------- Mapchange to cs_assault --------
+L 12/04/2026 - 01:43:02: [AMXX] Failed to open dictionary file: cstrike/addons/amxmodx/data/lang/rmlang.txt
+L 12/04/2026 - 02:01:01: [mapchooser.amxx] Vote: Voting for the nextmap started
+L 12/04/2026 - 02:01:16: [mapchooser.amxx] Vote: Voting for the nextmap finished. The nextmap will be cs_office
+L 12/04/2026 - 02:03:10: -------- Mapchange to cs_office --------
+L 12/04/2026 - 02:03:10: [AMXX] Failed to open dictionary file: cstrike/addons/amxmodx/data/lang/rmlang.txt
+L 12/04/2026 - 02:21:10: [mapchooser.amxx] Vote: Voting for the nextmap started
+L 12/04/2026 - 02:21:25: [mapchooser.amxx] Vote: Voting for the nextmap finished. The nextmap will be cs_italy
+L 12/04/2026 - 02:23:19: -------- Mapchange to cs_italy --------
+L 12/04/2026 - 02:23:19: [AMXX] Failed to open dictionary file: cstrike/addons/amxmodx/data/lang/rmlang.txt
+L 12/04/2026 - 02:41:18: [mapchooser.amxx] Vote: Voting for the nextmap started
+L 12/04/2026 - 02:41:33: [mapchooser.amxx] Vote: Voting for the nextmap finished. The nextmap will be cs_backalley
+L 12/04/2026 - 02:43:27: -------- Mapchange to cs_backalley --------
+L 12/04/2026 - 02:43:27: [AMXX] Failed to open dictionary file: cstrike/addons/amxmodx/data/lang/rmlang.txt
+L 12/04/2026 - 03:01:26: [mapchooser.amxx] Vote: Voting for the nextmap started
+L 12/04/2026 - 03:01:41: [mapchooser.amxx] Vote: Voting for the nextmap finished. The nextmap will be cs_militia
+L 12/04/2026 - 03:03:35: -------- Mapchange to cs_militia --------
+L 12/04/2026 - 03:03:36: [AMXX] Failed to open dictionary file: cstrike/addons/amxmodx/data/lang/rmlang.txt
+L 12/04/2026 - 03:21:35: [mapchooser.amxx] Vote: Voting for the nextmap started
+L 12/04/2026 - 03:21:50: [mapchooser.amxx] Vote: Voting for the nextmap finished. The nextmap will be de_train
+L 12/04/2026 - 03:23:44: -------- Mapchange to de_train --------
+L 12/04/2026 - 03:23:44: [AMXX] Failed to open dictionary file: cstrike/addons/amxmodx/data/lang/rmlang.txt
+L 12/04/2026 - 03:41:43: [mapchooser.amxx] Vote: Voting for the nextmap started
+L 12/04/2026 - 03:41:58: [mapchooser.amxx] Vote: Voting for the nextmap finished. The nextmap will be de_c4
+L 12/04/2026 - 03:43:52: -------- Mapchange to de_c4 --------
+L 12/04/2026 - 03:43:52: [AMXX] Failed to open dictionary file: cstrike/addons/amxmodx/data/lang/rmlang.txt
+L 12/04/2026 - 04:01:51: [mapchooser.amxx] Vote: Voting for the nextmap started
+L 12/04/2026 - 04:02:07: [mapchooser.amxx] Vote: Voting for the nextmap finished. The nextmap will be de_airstrip
+L 12/04/2026 - 04:04:01: -------- Mapchange to de_airstrip --------
+L 12/04/2026 - 04:04:01: [AMXX] Failed to open dictionary file: cstrike/addons/amxmodx/data/lang/rmlang.txt
+L 12/04/2026 - 04:22:00: [mapchooser.amxx] Vote: Voting for the nextmap started
+L 12/04/2026 - 04:22:15: [mapchooser.amxx] Vote: Voting for the nextmap finished. The nextmap will be cs_havana
+L 12/04/2026 - 04:24:09: -------- Mapchange to cs_havana --------
+L 12/04/2026 - 04:24:09: [AMXX] Failed to open dictionary file: cstrike/addons/amxmodx/data/lang/rmlang.txt
+L 12/04/2026 - 04:42:08: [mapchooser.amxx] Vote: Voting for the nextmap started
+L 12/04/2026 - 04:42:23: [mapchooser.amxx] Vote: Voting for the nextmap finished. The nextmap will be de_chateau
+L 12/04/2026 - 04:44:17: -------- Mapchange to de_chateau --------
+L 12/04/2026 - 04:44:17: [AMXX] Failed to open dictionary file: cstrike/addons/amxmodx/data/lang/rmlang.txt
+L 12/04/2026 - 05:02:17: [mapchooser.amxx] Vote: Voting for the nextmap started
+L 12/04/2026 - 05:02:32: [mapchooser.amxx] Vote: Voting for the nextmap finished. The nextmap will be de_aztec
+L 12/04/2026 - 05:04:26: -------- Mapchange to de_aztec --------
+L 12/04/2026 - 05:04:26: [AMXX] Failed to open dictionary file: cstrike/addons/amxmodx/data/lang/rmlang.txt
+L 12/04/2026 - 05:22:25: [mapchooser.amxx] Vote: Voting for the nextmap started
+L 12/04/2026 - 05:22:40: [mapchooser.amxx] Vote: Voting for the nextmap finished. The nextmap will be as_oilrig
+L 12/04/2026 - 05:24:34: -------- Mapchange to as_oilrig --------
+L 12/04/2026 - 05:24:34: [AMXX] Failed to open dictionary file: cstrike/addons/amxmodx/data/lang/rmlang.txt
+L 12/04/2026 - 05:42:33: [mapchooser.amxx] Vote: Voting for the nextmap started
+L 12/04/2026 - 05:42:48: [mapchooser.amxx] Vote: Voting for the nextmap finished. The nextmap will be cs_siege
+L 12/04/2026 - 05:44:42: -------- Mapchange to cs_siege --------
+L 12/04/2026 - 05:44:42: [AMXX] Failed to open dictionary file: cstrike/addons/amxmodx/data/lang/rmlang.txt
+L 12/04/2026 - 06:02:42: [mapchooser.amxx] Vote: Voting for the nextmap started
+L 12/04/2026 - 06:02:57: [mapchooser.amxx] Vote: Voting for the nextmap finished. The nextmap will be de_cbble
+L 12/04/2026 - 06:04:51: -------- Mapchange to de_cbble --------
+L 12/04/2026 - 06:04:51: [AMXX] Failed to open dictionary file: cstrike/addons/amxmodx/data/lang/rmlang.txt
+L 12/04/2026 - 06:22:50: [mapchooser.amxx] Vote: Voting for the nextmap started
+L 12/04/2026 - 06:23:05: [mapchooser.amxx] Vote: Voting for the nextmap finished. The nextmap will be de_dust
+L 12/04/2026 - 06:24:59: -------- Mapchange to de_dust --------
+L 12/04/2026 - 06:24:59: [AMXX] Failed to open dictionary file: cstrike/addons/amxmodx/data/lang/rmlang.txt
+L 12/04/2026 - 06:42:58: [mapchooser.amxx] Vote: Voting for the nextmap started
+L 12/04/2026 - 06:43:13: [mapchooser.amxx] Vote: Voting for the nextmap finished. The nextmap will be cs_747
+L 12/04/2026 - 06:45:07: -------- Mapchange to cs_747 --------
+L 12/04/2026 - 06:45:08: [AMXX] Failed to open dictionary file: cstrike/addons/amxmodx/data/lang/rmlang.txt
+L 12/04/2026 - 07:03:07: [mapchooser.amxx] Vote: Voting for the nextmap started
+L 12/04/2026 - 07:03:22: [mapchooser.amxx] Vote: Voting for the nextmap finished. The nextmap will be de_prodigy
+L 12/04/2026 - 07:05:16: -------- Mapchange to de_prodigy --------
+L 12/04/2026 - 07:05:16: [AMXX] Failed to open dictionary file: cstrike/addons/amxmodx/data/lang/rmlang.txt
+L 12/04/2026 - 07:23:15: [mapchooser.amxx] Vote: Voting for the nextmap started
+L 12/04/2026 - 07:23:30: [mapchooser.amxx] Vote: Voting for the nextmap finished. The nextmap will be cs_assault
+L 12/04/2026 - 07:25:24: -------- Mapchange to cs_assault --------
+L 12/04/2026 - 07:25:24: [AMXX] Failed to open dictionary file: cstrike/addons/amxmodx/data/lang/rmlang.txt
+L 12/04/2026 - 07:43:23: [mapchooser.amxx] Vote: Voting for the nextmap started
+L 12/04/2026 - 07:43:39: [mapchooser.amxx] Vote: Voting for the nextmap finished. The nextmap will be cs_office
+L 12/04/2026 - 07:45:33: -------- Mapchange to cs_office --------
+L 12/04/2026 - 07:45:33: [AMXX] Failed to open dictionary file: cstrike/addons/amxmodx/data/lang/rmlang.txt
+L 12/04/2026 - 08:03:32: [mapchooser.amxx] Vote: Voting for the nextmap started
+L 12/04/2026 - 08:03:47: [mapchooser.amxx] Vote: Voting for the nextmap finished. The nextmap will be cs_italy
+L 12/04/2026 - 08:05:41: -------- Mapchange to cs_italy --------
+L 12/04/2026 - 08:05:41: [AMXX] Failed to open dictionary file: cstrike/addons/amxmodx/data/lang/rmlang.txt
+L 12/04/2026 - 08:23:40: [mapchooser.amxx] Vote: Voting for the nextmap started
+L 12/04/2026 - 08:23:55: [mapchooser.amxx] Vote: Voting for the nextmap finished. The nextmap will be cs_backalley
+L 12/04/2026 - 08:25:49: -------- Mapchange to cs_backalley --------
+L 12/04/2026 - 08:25:49: [AMXX] Failed to open dictionary file: cstrike/addons/amxmodx/data/lang/rmlang.txt
+L 12/04/2026 - 08:43:49: [mapchooser.amxx] Vote: Voting for the nextmap started
+L 12/04/2026 - 08:44:04: [mapchooser.amxx] Vote: Voting for the nextmap finished. The nextmap will be cs_militia
+L 12/04/2026 - 08:45:58: -------- Mapchange to cs_militia --------
+L 12/04/2026 - 08:45:58: [AMXX] Failed to open dictionary file: cstrike/addons/amxmodx/data/lang/rmlang.txt
+L 12/04/2026 - 09:03:57: [mapchooser.amxx] Vote: Voting for the nextmap started
+L 12/04/2026 - 09:04:12: [mapchooser.amxx] Vote: Voting for the nextmap finished. The nextmap will be de_train
+L 12/04/2026 - 09:06:06: -------- Mapchange to de_train --------
+L 12/04/2026 - 09:06:06: [AMXX] Failed to open dictionary file: cstrike/addons/amxmodx/data/lang/rmlang.txt
+L 12/04/2026 - 09:24:05: [mapchooser.amxx] Vote: Voting for the nextmap started
+L 12/04/2026 - 09:24:20: [mapchooser.amxx] Vote: Voting for the nextmap finished. The nextmap will be de_c4
+L 12/04/2026 - 09:26:14: -------- Mapchange to de_c4 --------
+L 12/04/2026 - 09:26:14: [AMXX] Failed to open dictionary file: cstrike/addons/amxmodx/data/lang/rmlang.txt
+L 12/04/2026 - 09:44:13: [mapchooser.amxx] Vote: Voting for the nextmap started
+L 12/04/2026 - 09:44:29: [mapchooser.amxx] Vote: Voting for the nextmap finished. The nextmap will be de_airstrip
+L 12/04/2026 - 09:46:23: -------- Mapchange to de_airstrip --------
+L 12/04/2026 - 09:46:23: [AMXX] Failed to open dictionary file: cstrike/addons/amxmodx/data/lang/rmlang.txt
+L 12/04/2026 - 10:04:22: [mapchooser.amxx] Vote: Voting for the nextmap started
+L 12/04/2026 - 10:04:37: [mapchooser.amxx] Vote: Voting for the nextmap finished. The nextmap will be cs_havana
+L 12/04/2026 - 10:06:31: -------- Mapchange to cs_havana --------
+L 12/04/2026 - 10:06:31: [AMXX] Failed to open dictionary file: cstrike/addons/amxmodx/data/lang/rmlang.txt
+L 12/04/2026 - 10:24:30: [mapchooser.amxx] Vote: Voting for the nextmap started
+L 12/04/2026 - 10:24:45: [mapchooser.amxx] Vote: Voting for the nextmap finished. The nextmap will be de_chateau
+L 12/04/2026 - 10:26:39: -------- Mapchange to de_chateau --------
+L 12/04/2026 - 10:26:39: [AMXX] Failed to open dictionary file: cstrike/addons/amxmodx/data/lang/rmlang.txt
+L 12/04/2026 - 10:44:39: [mapchooser.amxx] Vote: Voting for the nextmap started
+L 12/04/2026 - 10:44:54: [mapchooser.amxx] Vote: Voting for the nextmap finished. The nextmap will be de_aztec
+L 12/04/2026 - 10:46:48: -------- Mapchange to de_aztec --------
+L 12/04/2026 - 10:46:48: [AMXX] Failed to open dictionary file: cstrike/addons/amxmodx/data/lang/rmlang.txt
+L 12/04/2026 - 11:04:47: [mapchooser.amxx] Vote: Voting for the nextmap started
+L 12/04/2026 - 11:05:02: [mapchooser.amxx] Vote: Voting for the nextmap finished. The nextmap will be as_oilrig
+L 12/04/2026 - 11:06:56: -------- Mapchange to as_oilrig --------
+L 12/04/2026 - 11:06:56: [AMXX] Failed to open dictionary file: cstrike/addons/amxmodx/data/lang/rmlang.txt
+L 12/04/2026 - 11:24:55: [mapchooser.amxx] Vote: Voting for the nextmap started
+L 12/04/2026 - 11:25:10: [mapchooser.amxx] Vote: Voting for the nextmap finished. The nextmap will be cs_siege
+L 12/04/2026 - 11:27:04: -------- Mapchange to cs_siege --------
+L 12/04/2026 - 11:27:04: [AMXX] Failed to open dictionary file: cstrike/addons/amxmodx/data/lang/rmlang.txt
+L 12/04/2026 - 11:45:04: [mapchooser.amxx] Vote: Voting for the nextmap started
+L 12/04/2026 - 11:45:19: [mapchooser.amxx] Vote: Voting for the nextmap finished. The nextmap will be de_cbble
+L 12/04/2026 - 11:47:13: -------- Mapchange to de_cbble --------
+L 12/04/2026 - 11:47:13: [AMXX] Failed to open dictionary file: cstrike/addons/amxmodx/data/lang/rmlang.txt
+L 12/04/2026 - 12:05:12: [mapchooser.amxx] Vote: Voting for the nextmap started
+L 12/04/2026 - 12:05:27: [mapchooser.amxx] Vote: Voting for the nextmap finished. The nextmap will be de_dust
+L 12/04/2026 - 12:07:21: -------- Mapchange to de_dust --------
+L 12/04/2026 - 12:07:21: [AMXX] Failed to open dictionary file: cstrike/addons/amxmodx/data/lang/rmlang.txt
+L 12/04/2026 - 12:25:20: [mapchooser.amxx] Vote: Voting for the nextmap started
+L 12/04/2026 - 12:25:35: [mapchooser.amxx] Vote: Voting for the nextmap finished. The nextmap will be cs_747
+L 12/04/2026 - 12:27:29: -------- Mapchange to cs_747 --------
+L 12/04/2026 - 12:27:30: [AMXX] Failed to open dictionary file: cstrike/addons/amxmodx/data/lang/rmlang.txt
+L 12/04/2026 - 12:45:29: [mapchooser.amxx] Vote: Voting for the nextmap started
+L 12/04/2026 - 12:45:44: [mapchooser.amxx] Vote: Voting for the nextmap finished. The nextmap will be de_prodigy
+L 12/04/2026 - 12:47:38: -------- Mapchange to de_prodigy --------
+L 12/04/2026 - 12:47:38: [AMXX] Failed to open dictionary file: cstrike/addons/amxmodx/data/lang/rmlang.txt
+L 12/04/2026 - 13:05:37: [mapchooser.amxx] Vote: Voting for the nextmap started
+L 12/04/2026 - 13:05:52: [mapchooser.amxx] Vote: Voting for the nextmap finished. The nextmap will be cs_assault
+L 12/04/2026 - 13:07:46: -------- Mapchange to cs_assault --------
+L 12/04/2026 - 13:07:46: [AMXX] Failed to open dictionary file: cstrike/addons/amxmodx/data/lang/rmlang.txt
+L 12/04/2026 - 13:25:45: [mapchooser.amxx] Vote: Voting for the nextmap started
+L 12/04/2026 - 13:26:00: [mapchooser.amxx] Vote: Voting for the nextmap finished. The nextmap will be cs_office
+L 12/04/2026 - 13:27:54: -------- Mapchange to cs_office --------
+L 12/04/2026 - 13:27:55: [AMXX] Failed to open dictionary file: cstrike/addons/amxmodx/data/lang/rmlang.txt
+L 12/04/2026 - 13:45:54: [mapchooser.amxx] Vote: Voting for the nextmap started
+L 12/04/2026 - 13:46:09: [mapchooser.amxx] Vote: Voting for the nextmap finished. The nextmap will be cs_italy
+L 12/04/2026 - 13:48:03: -------- Mapchange to cs_italy --------
+L 12/04/2026 - 13:48:03: [AMXX] Failed to open dictionary file: cstrike/addons/amxmodx/data/lang/rmlang.txt
+L 12/04/2026 - 14:06:02: [mapchooser.amxx] Vote: Voting for the nextmap started
+L 12/04/2026 - 14:06:17: [mapchooser.amxx] Vote: Voting for the nextmap finished. The nextmap will be cs_backalley
+L 12/04/2026 - 14:08:11: -------- Mapchange to cs_backalley --------
+L 12/04/2026 - 14:08:11: [AMXX] Failed to open dictionary file: cstrike/addons/amxmodx/data/lang/rmlang.txt
+L 12/04/2026 - 14:26:11: [mapchooser.amxx] Vote: Voting for the nextmap started
+L 12/04/2026 - 14:26:26: [mapchooser.amxx] Vote: Voting for the nextmap finished. The nextmap will be cs_militia
+L 12/04/2026 - 14:28:19: -------- Mapchange to cs_militia --------
+L 12/04/2026 - 14:28:20: [AMXX] Failed to open dictionary file: cstrike/addons/amxmodx/data/lang/rmlang.txt
+L 12/04/2026 - 14:46:19: [mapchooser.amxx] Vote: Voting for the nextmap started
+L 12/04/2026 - 14:46:34: [mapchooser.amxx] Vote: Voting for the nextmap finished. The nextmap will be de_train
+L 12/04/2026 - 14:48:28: -------- Mapchange to de_train --------
+L 12/04/2026 - 14:48:28: [AMXX] Failed to open dictionary file: cstrike/addons/amxmodx/data/lang/rmlang.txt
+L 12/04/2026 - 15:06:27: [mapchooser.amxx] Vote: Voting for the nextmap started
+L 12/04/2026 - 15:06:42: [mapchooser.amxx] Vote: Voting for the nextmap finished. The nextmap will be de_c4
+L 12/04/2026 - 15:08:36: -------- Mapchange to de_c4 --------
+L 12/04/2026 - 15:08:36: [AMXX] Failed to open dictionary file: cstrike/addons/amxmodx/data/lang/rmlang.txt
+L 12/04/2026 - 15:26:35: [mapchooser.amxx] Vote: Voting for the nextmap started
+L 12/04/2026 - 15:26:50: [mapchooser.amxx] Vote: Voting for the nextmap finished. The nextmap will be de_airstrip
+L 12/04/2026 - 15:28:44: -------- Mapchange to de_airstrip --------
+L 12/04/2026 - 15:28:45: [AMXX] Failed to open dictionary file: cstrike/addons/amxmodx/data/lang/rmlang.txt
+L 12/04/2026 - 15:46:44: [mapchooser.amxx] Vote: Voting for the nextmap started
+L 12/04/2026 - 15:46:59: [mapchooser.amxx] Vote: Voting for the nextmap finished. The nextmap will be cs_havana
+L 12/04/2026 - 15:48:53: -------- Mapchange to cs_havana --------
+L 12/04/2026 - 15:48:53: [AMXX] Failed to open dictionary file: cstrike/addons/amxmodx/data/lang/rmlang.txt
+L 12/04/2026 - 16:06:52: [mapchooser.amxx] Vote: Voting for the nextmap started
+L 12/04/2026 - 16:07:07: [mapchooser.amxx] Vote: Voting for the nextmap finished. The nextmap will be de_chateau
+L 12/04/2026 - 16:09:01: -------- Mapchange to de_chateau --------
+L 12/04/2026 - 16:09:01: [AMXX] Failed to open dictionary file: cstrike/addons/amxmodx/data/lang/rmlang.txt
+L 12/04/2026 - 16:27:01: [mapchooser.amxx] Vote: Voting for the nextmap started
+L 12/04/2026 - 16:27:16: [mapchooser.amxx] Vote: Voting for the nextmap finished. The nextmap will be de_aztec
+L 12/04/2026 - 16:29:10: -------- Mapchange to de_aztec --------
+L 12/04/2026 - 16:29:10: [AMXX] Failed to open dictionary file: cstrike/addons/amxmodx/data/lang/rmlang.txt
+L 12/04/2026 - 16:47:09: [mapchooser.amxx] Vote: Voting for the nextmap started
+L 12/04/2026 - 16:47:24: [mapchooser.amxx] Vote: Voting for the nextmap finished. The nextmap will be as_oilrig
+L 12/04/2026 - 16:49:18: -------- Mapchange to as_oilrig --------
+L 12/04/2026 - 16:49:18: [AMXX] Failed to open dictionary file: cstrike/addons/amxmodx/data/lang/rmlang.txt
+L 12/04/2026 - 17:07:17: [mapchooser.amxx] Vote: Voting for the nextmap started
+L 12/04/2026 - 17:07:32: [mapchooser.amxx] Vote: Voting for the nextmap finished. The nextmap will be cs_siege
+L 12/04/2026 - 17:09:26: -------- Mapchange to cs_siege --------
+L 12/04/2026 - 17:09:26: [AMXX] Failed to open dictionary file: cstrike/addons/amxmodx/data/lang/rmlang.txt
+L 12/04/2026 - 17:27:25: [mapchooser.amxx] Vote: Voting for the nextmap started
+L 12/04/2026 - 17:27:41: [mapchooser.amxx] Vote: Voting for the nextmap finished. The nextmap will be de_cbble
+L 12/04/2026 - 17:29:34: -------- Mapchange to de_cbble --------
+L 12/04/2026 - 17:29:35: [AMXX] Failed to open dictionary file: cstrike/addons/amxmodx/data/lang/rmlang.txt
+L 12/04/2026 - 17:47:34: [mapchooser.amxx] Vote: Voting for the nextmap started
+L 12/04/2026 - 17:47:49: [mapchooser.amxx] Vote: Voting for the nextmap finished. The nextmap will be de_dust
+L 12/04/2026 - 17:49:43: -------- Mapchange to de_dust --------
+L 12/04/2026 - 17:49:43: [AMXX] Failed to open dictionary file: cstrike/addons/amxmodx/data/lang/rmlang.txt
+L 12/04/2026 - 18:07:42: [mapchooser.amxx] Vote: Voting for the nextmap started
+L 12/04/2026 - 18:07:57: [mapchooser.amxx] Vote: Voting for the nextmap finished. The nextmap will be cs_747
+L 12/04/2026 - 18:09:51: -------- Mapchange to cs_747 --------
+L 12/04/2026 - 18:09:51: [AMXX] Failed to open dictionary file: cstrike/addons/amxmodx/data/lang/rmlang.txt
+L 12/04/2026 - 18:27:50: [mapchooser.amxx] Vote: Voting for the nextmap started
+L 12/04/2026 - 18:28:05: [mapchooser.amxx] Vote: Voting for the nextmap finished. The nextmap will be de_prodigy
+L 12/04/2026 - 18:30:00: -------- Mapchange to de_prodigy --------
+L 12/04/2026 - 18:30:00: [AMXX] Failed to open dictionary file: cstrike/addons/amxmodx/data/lang/rmlang.txt
+L 12/04/2026 - 18:47:59: [mapchooser.amxx] Vote: Voting for the nextmap started
+L 12/04/2026 - 18:48:14: [mapchooser.amxx] Vote: Voting for the nextmap finished. The nextmap will be cs_assault
+L 12/04/2026 - 18:50:08: -------- Mapchange to cs_assault --------
+L 12/04/2026 - 18:50:08: [AMXX] Failed to open dictionary file: cstrike/addons/amxmodx/data/lang/rmlang.txt
+L 12/04/2026 - 19:08:07: [mapchooser.amxx] Vote: Voting for the nextmap started
+L 12/04/2026 - 19:08:22: [mapchooser.amxx] Vote: Voting for the nextmap finished. The nextmap will be cs_office
+L 12/04/2026 - 19:10:16: -------- Mapchange to cs_office --------
+L 12/04/2026 - 19:10:16: [AMXX] Failed to open dictionary file: cstrike/addons/amxmodx/data/lang/rmlang.txt
+L 12/04/2026 - 19:28:16: [mapchooser.amxx] Vote: Voting for the nextmap started
+L 12/04/2026 - 19:28:31: [mapchooser.amxx] Vote: Voting for the nextmap finished. The nextmap will be cs_italy
+L 12/04/2026 - 19:30:25: -------- Mapchange to cs_italy --------
+L 12/04/2026 - 19:30:25: [AMXX] Failed to open dictionary file: cstrike/addons/amxmodx/data/lang/rmlang.txt
+L 12/04/2026 - 19:48:24: [mapchooser.amxx] Vote: Voting for the nextmap started
+L 12/04/2026 - 19:48:39: [mapchooser.amxx] Vote: Voting for the nextmap finished. The nextmap will be cs_backalley
+L 12/04/2026 - 19:50:33: -------- Mapchange to cs_backalley --------
+L 12/04/2026 - 19:50:33: [AMXX] Failed to open dictionary file: cstrike/addons/amxmodx/data/lang/rmlang.txt
+L 12/04/2026 - 20:08:32: [mapchooser.amxx] Vote: Voting for the nextmap started
+L 12/04/2026 - 20:08:47: [mapchooser.amxx] Vote: Voting for the nextmap finished. The nextmap will be cs_militia
+L 12/04/2026 - 20:10:41: -------- Mapchange to cs_militia --------
+L 12/04/2026 - 20:10:42: [AMXX] Failed to open dictionary file: cstrike/addons/amxmodx/data/lang/rmlang.txt
+L 12/04/2026 - 20:28:41: [mapchooser.amxx] Vote: Voting for the nextmap started
+L 12/04/2026 - 20:28:56: [mapchooser.amxx] Vote: Voting for the nextmap finished. The nextmap will be de_train
+L 12/04/2026 - 20:30:50: -------- Mapchange to de_train --------
+L 12/04/2026 - 20:30:50: [AMXX] Failed to open dictionary file: cstrike/addons/amxmodx/data/lang/rmlang.txt
+L 12/04/2026 - 20:48:49: [mapchooser.amxx] Vote: Voting for the nextmap started
+L 12/04/2026 - 20:49:04: [mapchooser.amxx] Vote: Voting for the nextmap finished. The nextmap will be de_c4
+L 12/04/2026 - 20:50:58: -------- Mapchange to de_c4 --------
+L 12/04/2026 - 20:50:58: [AMXX] Failed to open dictionary file: cstrike/addons/amxmodx/data/lang/rmlang.txt
+L 12/04/2026 - 21:08:57: [mapchooser.amxx] Vote: Voting for the nextmap started
+L 12/04/2026 - 21:09:13: [mapchooser.amxx] Vote: Voting for the nextmap finished. The nextmap will be de_airstrip
+L 12/04/2026 - 21:11:07: -------- Mapchange to de_airstrip --------
+L 12/04/2026 - 21:11:07: [AMXX] Failed to open dictionary file: cstrike/addons/amxmodx/data/lang/rmlang.txt

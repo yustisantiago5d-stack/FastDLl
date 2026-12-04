@@ -1,0 +1,532 @@
+L 11/29/2026 - 00:14:12: GameConfig CRC computed engine=E9E42234 (/home/container/engine_i486.so)
+L 11/29/2026 - 00:14:12: GameConfig CRC computed server=09101E8B (/home/container/cstrike/dlls/cs.so)
+L 11/29/2026 - 00:14:12: GameConfig CRC mismatch for game "*" section "*" library "engine" platform "<unknown>" expected ???????? got E9E42234
+L 11/29/2026 - 00:14:12: GameConfig CRC mismatch for game "*" section "*" library "engine" platform "linux" expected 48E4E4D5 got E9E42234
+L 11/29/2026 - 00:14:12: GameConfig CRC mismatch for game "*" section "*" library "engine" platform "<unknown>" expected ???????? got E9E42234
+L 11/29/2026 - 00:14:12: -------- Mapchange to de_dust2 --------
+L 11/29/2026 - 00:14:12: GameConfig CRC mismatch for game "*" section "*" library "server" platform "<unknown>" expected ???????? got 09101E8B
+L 11/29/2026 - 00:14:14: GameConfig CRC computed engine=E9E42234 (/home/container/engine_i486.so)
+L 11/29/2026 - 00:14:14: GameConfig CRC computed server=09101E8B (/home/container/cstrike/dlls/cs.so)
+L 11/29/2026 - 00:14:14: GameConfig CRC mismatch for game "*" section "*" library "engine" platform "<unknown>" expected ???????? got E9E42234
+L 11/29/2026 - 00:14:14: GameConfig CRC mismatch for game "*" section "*" library "engine" platform "linux" expected 48E4E4D5 got E9E42234
+L 11/29/2026 - 00:14:14: GameConfig CRC mismatch for game "*" section "*" library "engine" platform "<unknown>" expected ???????? got E9E42234
+L 11/29/2026 - 00:14:14: -------- Mapchange to de_dust2 --------
+L 11/29/2026 - 00:14:14: GameConfig CRC mismatch for game "*" section "*" library "server" platform "<unknown>" expected ???????? got 09101E8B
+L 11/29/2026 - 00:29:52: GameConfig CRC computed engine=E9E42234 (/home/container/engine_i486.so)
+L 11/29/2026 - 00:29:52: GameConfig CRC computed server=09101E8B (/home/container/cstrike/dlls/cs.so)
+L 11/29/2026 - 00:29:52: GameConfig CRC mismatch for game "*" section "*" library "engine" platform "<unknown>" expected ???????? got E9E42234
+L 11/29/2026 - 00:29:52: GameConfig CRC mismatch for game "*" section "*" library "engine" platform "linux" expected 48E4E4D5 got E9E42234
+L 11/29/2026 - 00:29:52: GameConfig CRC mismatch for game "*" section "*" library "engine" platform "<unknown>" expected ???????? got E9E42234
+L 11/29/2026 - 00:29:52: -------- Mapchange to de_dust2 --------
+L 11/29/2026 - 00:32:00: [admin.amxx] Login: "ᴀʟᴇᴊ | 愛<1><STEAM_0:0:5635930><>" became an admin (account "STEAM_0:0:5635930") (access "abcdefghijklmnopqrstuv") (address "38.137.179.10")
+L 11/29/2026 - 00:35:43: GameConfig CRC computed engine=E9E42234 (/home/container/engine_i486.so)
+L 11/29/2026 - 00:35:43: GameConfig CRC computed server=09101E8B (/home/container/cstrike/dlls/cs.so)
+L 11/29/2026 - 00:35:43: GameConfig CRC mismatch for game "*" section "*" library "engine" platform "<unknown>" expected ???????? got E9E42234
+L 11/29/2026 - 00:35:43: GameConfig CRC mismatch for game "*" section "*" library "engine" platform "linux" expected 48E4E4D5 got E9E42234
+L 11/29/2026 - 00:35:43: GameConfig CRC mismatch for game "*" section "*" library "engine" platform "<unknown>" expected ???????? got E9E42234
+L 11/29/2026 - 00:35:43: -------- Mapchange to de_dust2 --------
+L 11/29/2026 - 00:35:49: [admin.amxx] Login: "ᴀʟᴇᴊ | 愛<1><STEAM_0:0:5635930><>" became an admin (account "STEAM_0:0:5635930") (access "abcdefghijklmnopqrstuv") (address "38.137.179.10")
+L 11/29/2026 - 00:37:41: GameConfig CRC computed engine=E9E42234 (/home/container/engine_i486.so)
+L 11/29/2026 - 00:37:41: GameConfig CRC computed server=09101E8B (/home/container/cstrike/dlls/cs.so)
+L 11/29/2026 - 00:37:41: GameConfig CRC mismatch for game "*" section "*" library "engine" platform "<unknown>" expected ???????? got E9E42234
+L 11/29/2026 - 00:37:41: GameConfig CRC mismatch for game "*" section "*" library "engine" platform "linux" expected 48E4E4D5 got E9E42234
+L 11/29/2026 - 00:37:41: GameConfig CRC mismatch for game "*" section "*" library "engine" platform "<unknown>" expected ???????? got E9E42234
+L 11/29/2026 - 00:37:41: -------- Mapchange to de_dust2 --------
+L 11/29/2026 - 00:37:41: GameConfig CRC mismatch for game "*" section "*" library "server" platform "<unknown>" expected ???????? got 09101E8B
+L 11/29/2026 - 00:37:43: GameConfig CRC computed engine=E9E42234 (/home/container/engine_i486.so)
+L 11/29/2026 - 00:37:43: GameConfig CRC computed server=09101E8B (/home/container/cstrike/dlls/cs.so)
+L 11/29/2026 - 00:37:43: GameConfig CRC mismatch for game "*" section "*" library "engine" platform "<unknown>" expected ???????? got E9E42234
+L 11/29/2026 - 00:37:43: GameConfig CRC mismatch for game "*" section "*" library "engine" platform "linux" expected 48E4E4D5 got E9E42234
+L 11/29/2026 - 00:37:43: GameConfig CRC mismatch for game "*" section "*" library "engine" platform "<unknown>" expected ???????? got E9E42234
+L 11/29/2026 - 00:37:43: -------- Mapchange to de_dust2 --------
+L 11/29/2026 - 00:37:43: GameConfig CRC mismatch for game "*" section "*" library "server" platform "<unknown>" expected ???????? got 09101E8B
+L 11/29/2026 - 00:38:52: GameConfig CRC computed engine=E9E42234 (/home/container/engine_i486.so)
+L 11/29/2026 - 00:38:52: GameConfig CRC computed server=09101E8B (/home/container/cstrike/dlls/cs.so)
+L 11/29/2026 - 00:38:52: GameConfig CRC mismatch for game "*" section "*" library "engine" platform "<unknown>" expected ???????? got E9E42234
+L 11/29/2026 - 00:38:52: GameConfig CRC mismatch for game "*" section "*" library "engine" platform "linux" expected 48E4E4D5 got E9E42234
+L 11/29/2026 - 00:38:52: GameConfig CRC mismatch for game "*" section "*" library "engine" platform "<unknown>" expected ???????? got E9E42234
+L 11/29/2026 - 00:38:52: -------- Mapchange to de_dust2 --------
+L 11/29/2026 - 00:39:22: GameConfig CRC computed engine=E9E42234 (/home/container/engine_i486.so)
+L 11/29/2026 - 00:39:22: GameConfig CRC computed server=09101E8B (/home/container/cstrike/dlls/cs.so)
+L 11/29/2026 - 00:39:22: GameConfig CRC mismatch for game "*" section "*" library "engine" platform "<unknown>" expected ???????? got E9E42234
+L 11/29/2026 - 00:39:22: GameConfig CRC mismatch for game "*" section "*" library "engine" platform "linux" expected 48E4E4D5 got E9E42234
+L 11/29/2026 - 00:39:22: GameConfig CRC mismatch for game "*" section "*" library "engine" platform "<unknown>" expected ???????? got E9E42234
+L 11/29/2026 - 00:39:22: -------- Mapchange to de_dust2 --------
+L 11/29/2026 - 00:39:40: GameConfig CRC computed engine=E9E42234 (/home/container/engine_i486.so)
+L 11/29/2026 - 00:39:40: GameConfig CRC computed server=09101E8B (/home/container/cstrike/dlls/cs.so)
+L 11/29/2026 - 00:39:40: GameConfig CRC mismatch for game "*" section "*" library "engine" platform "<unknown>" expected ???????? got E9E42234
+L 11/29/2026 - 00:39:40: GameConfig CRC mismatch for game "*" section "*" library "engine" platform "linux" expected 48E4E4D5 got E9E42234
+L 11/29/2026 - 00:39:40: GameConfig CRC mismatch for game "*" section "*" library "engine" platform "<unknown>" expected ???????? got E9E42234
+L 11/29/2026 - 00:39:40: -------- Mapchange to de_dust2 --------
+L 11/29/2026 - 00:39:51: GameConfig CRC computed engine=E9E42234 (/home/container/engine_i486.so)
+L 11/29/2026 - 00:39:51: GameConfig CRC computed server=09101E8B (/home/container/cstrike/dlls/cs.so)
+L 11/29/2026 - 00:39:51: GameConfig CRC mismatch for game "*" section "*" library "engine" platform "<unknown>" expected ???????? got E9E42234
+L 11/29/2026 - 00:39:51: GameConfig CRC mismatch for game "*" section "*" library "engine" platform "linux" expected 48E4E4D5 got E9E42234
+L 11/29/2026 - 00:39:51: GameConfig CRC mismatch for game "*" section "*" library "engine" platform "<unknown>" expected ???????? got E9E42234
+L 11/29/2026 - 00:39:51: -------- Mapchange to de_dust2 --------
+L 11/29/2026 - 00:39:51: [nom.amxx] Loaded 24 active maps from addons/amxmodx/configs/maps.ini.
+L 11/29/2026 - 00:40:07: GameConfig CRC computed engine=E9E42234 (/home/container/engine_i486.so)
+L 11/29/2026 - 00:40:07: GameConfig CRC computed server=09101E8B (/home/container/cstrike/dlls/cs.so)
+L 11/29/2026 - 00:40:07: GameConfig CRC mismatch for game "*" section "*" library "engine" platform "<unknown>" expected ???????? got E9E42234
+L 11/29/2026 - 00:40:07: GameConfig CRC mismatch for game "*" section "*" library "engine" platform "linux" expected 48E4E4D5 got E9E42234
+L 11/29/2026 - 00:40:07: GameConfig CRC mismatch for game "*" section "*" library "engine" platform "<unknown>" expected ???????? got E9E42234
+L 11/29/2026 - 00:40:07: -------- Mapchange to de_dust2 --------
+L 11/29/2026 - 00:40:07: [nom.amxx] Loaded 24 active maps from addons/amxmodx/configs/maps.ini.
+L 11/29/2026 - 00:40:26: GameConfig CRC computed engine=E9E42234 (/home/container/engine_i486.so)
+L 11/29/2026 - 00:40:26: GameConfig CRC computed server=09101E8B (/home/container/cstrike/dlls/cs.so)
+L 11/29/2026 - 00:40:26: GameConfig CRC mismatch for game "*" section "*" library "engine" platform "<unknown>" expected ???????? got E9E42234
+L 11/29/2026 - 00:40:26: GameConfig CRC mismatch for game "*" section "*" library "engine" platform "linux" expected 48E4E4D5 got E9E42234
+L 11/29/2026 - 00:40:26: GameConfig CRC mismatch for game "*" section "*" library "engine" platform "<unknown>" expected ???????? got E9E42234
+L 11/29/2026 - 00:40:26: -------- Mapchange to de_dust2 --------
+L 11/29/2026 - 00:40:26: GameConfig CRC mismatch for game "*" section "*" library "server" platform "<unknown>" expected ???????? got 09101E8B
+L 11/29/2026 - 00:40:28: GameConfig CRC computed engine=E9E42234 (/home/container/engine_i486.so)
+L 11/29/2026 - 00:40:28: GameConfig CRC computed server=09101E8B (/home/container/cstrike/dlls/cs.so)
+L 11/29/2026 - 00:40:28: GameConfig CRC mismatch for game "*" section "*" library "engine" platform "<unknown>" expected ???????? got E9E42234
+L 11/29/2026 - 00:40:28: GameConfig CRC mismatch for game "*" section "*" library "engine" platform "linux" expected 48E4E4D5 got E9E42234
+L 11/29/2026 - 00:40:28: GameConfig CRC mismatch for game "*" section "*" library "engine" platform "<unknown>" expected ???????? got E9E42234
+L 11/29/2026 - 00:40:28: -------- Mapchange to de_dust2 --------
+L 11/29/2026 - 00:40:28: GameConfig CRC mismatch for game "*" section "*" library "server" platform "<unknown>" expected ???????? got 09101E8B
+L 11/29/2026 - 00:40:51: GameConfig CRC computed engine=E9E42234 (/home/container/engine_i486.so)
+L 11/29/2026 - 00:40:51: GameConfig CRC computed server=09101E8B (/home/container/cstrike/dlls/cs.so)
+L 11/29/2026 - 00:40:51: GameConfig CRC mismatch for game "*" section "*" library "engine" platform "<unknown>" expected ???????? got E9E42234
+L 11/29/2026 - 00:40:51: GameConfig CRC mismatch for game "*" section "*" library "engine" platform "linux" expected 48E4E4D5 got E9E42234
+L 11/29/2026 - 00:40:51: GameConfig CRC mismatch for game "*" section "*" library "engine" platform "<unknown>" expected ???????? got E9E42234
+L 11/29/2026 - 00:40:51: -------- Mapchange to de_dust2 --------
+L 11/29/2026 - 00:40:51: GameConfig CRC mismatch for game "*" section "*" library "server" platform "<unknown>" expected ???????? got 09101E8B
+L 11/29/2026 - 00:41:06: GameConfig CRC computed engine=E9E42234 (/home/container/engine_i486.so)
+L 11/29/2026 - 00:41:06: GameConfig CRC computed server=09101E8B (/home/container/cstrike/dlls/cs.so)
+L 11/29/2026 - 00:41:06: GameConfig CRC mismatch for game "*" section "*" library "engine" platform "<unknown>" expected ???????? got E9E42234
+L 11/29/2026 - 00:41:06: GameConfig CRC mismatch for game "*" section "*" library "engine" platform "linux" expected 48E4E4D5 got E9E42234
+L 11/29/2026 - 00:41:06: GameConfig CRC mismatch for game "*" section "*" library "engine" platform "<unknown>" expected ???????? got E9E42234
+L 11/29/2026 - 00:41:06: -------- Mapchange to de_dust2 --------
+L 11/29/2026 - 00:41:06: GameConfig CRC mismatch for game "*" section "*" library "server" platform "<unknown>" expected ???????? got 09101E8B
+L 11/29/2026 - 00:41:32: GameConfig CRC computed engine=E9E42234 (/home/container/engine_i486.so)
+L 11/29/2026 - 00:41:32: GameConfig CRC computed server=09101E8B (/home/container/cstrike/dlls/cs.so)
+L 11/29/2026 - 00:41:32: GameConfig CRC mismatch for game "*" section "*" library "engine" platform "<unknown>" expected ???????? got E9E42234
+L 11/29/2026 - 00:41:32: GameConfig CRC mismatch for game "*" section "*" library "engine" platform "linux" expected 48E4E4D5 got E9E42234
+L 11/29/2026 - 00:41:32: GameConfig CRC mismatch for game "*" section "*" library "engine" platform "<unknown>" expected ???????? got E9E42234
+L 11/29/2026 - 00:41:32: -------- Mapchange to de_dust2 --------
+L 11/29/2026 - 00:41:32: GameConfig CRC mismatch for game "*" section "*" library "server" platform "<unknown>" expected ???????? got 09101E8B
+L 11/29/2026 - 00:41:34: GameConfig CRC computed engine=E9E42234 (/home/container/engine_i486.so)
+L 11/29/2026 - 00:41:34: GameConfig CRC computed server=09101E8B (/home/container/cstrike/dlls/cs.so)
+L 11/29/2026 - 00:41:34: GameConfig CRC mismatch for game "*" section "*" library "engine" platform "<unknown>" expected ???????? got E9E42234
+L 11/29/2026 - 00:41:34: GameConfig CRC mismatch for game "*" section "*" library "engine" platform "linux" expected 48E4E4D5 got E9E42234
+L 11/29/2026 - 00:41:34: GameConfig CRC mismatch for game "*" section "*" library "engine" platform "<unknown>" expected ???????? got E9E42234
+L 11/29/2026 - 00:41:34: -------- Mapchange to de_dust2 --------
+L 11/29/2026 - 00:41:34: GameConfig CRC mismatch for game "*" section "*" library "server" platform "<unknown>" expected ???????? got 09101E8B
+L 11/29/2026 - 00:42:00: GameConfig CRC computed engine=E9E42234 (/home/container/engine_i486.so)
+L 11/29/2026 - 00:42:00: GameConfig CRC computed server=09101E8B (/home/container/cstrike/dlls/cs.so)
+L 11/29/2026 - 00:42:00: GameConfig CRC mismatch for game "*" section "*" library "engine" platform "<unknown>" expected ???????? got E9E42234
+L 11/29/2026 - 00:42:00: GameConfig CRC mismatch for game "*" section "*" library "engine" platform "linux" expected 48E4E4D5 got E9E42234
+L 11/29/2026 - 00:42:00: GameConfig CRC mismatch for game "*" section "*" library "engine" platform "<unknown>" expected ???????? got E9E42234
+L 11/29/2026 - 00:42:00: -------- Mapchange to de_dust2 --------
+L 11/29/2026 - 00:42:00: GameConfig CRC mismatch for game "*" section "*" library "server" platform "<unknown>" expected ???????? got 09101E8B
+L 11/29/2026 - 00:42:18: GameConfig CRC computed engine=E9E42234 (/home/container/engine_i486.so)
+L 11/29/2026 - 00:42:18: GameConfig CRC computed server=09101E8B (/home/container/cstrike/dlls/cs.so)
+L 11/29/2026 - 00:42:18: GameConfig CRC mismatch for game "*" section "*" library "engine" platform "<unknown>" expected ???????? got E9E42234
+L 11/29/2026 - 00:42:18: GameConfig CRC mismatch for game "*" section "*" library "engine" platform "linux" expected 48E4E4D5 got E9E42234
+L 11/29/2026 - 00:42:18: GameConfig CRC mismatch for game "*" section "*" library "engine" platform "<unknown>" expected ???????? got E9E42234
+L 11/29/2026 - 00:42:18: -------- Mapchange to de_dust2 --------
+L 11/29/2026 - 00:42:18: GameConfig CRC mismatch for game "*" section "*" library "server" platform "<unknown>" expected ???????? got 09101E8B
+L 11/29/2026 - 00:42:32: GameConfig CRC computed engine=E9E42234 (/home/container/engine_i486.so)
+L 11/29/2026 - 00:42:32: GameConfig CRC computed server=09101E8B (/home/container/cstrike/dlls/cs.so)
+L 11/29/2026 - 00:42:32: GameConfig CRC mismatch for game "*" section "*" library "engine" platform "<unknown>" expected ???????? got E9E42234
+L 11/29/2026 - 00:42:32: GameConfig CRC mismatch for game "*" section "*" library "engine" platform "linux" expected 48E4E4D5 got E9E42234
+L 11/29/2026 - 00:42:32: GameConfig CRC mismatch for game "*" section "*" library "engine" platform "<unknown>" expected ???????? got E9E42234
+L 11/29/2026 - 00:42:32: -------- Mapchange to de_dust2 --------
+L 11/29/2026 - 00:42:32: [nom.amxx] Loaded 24 active maps from addons/amxmodx/configs/maps.ini.
+L 11/29/2026 - 00:42:49: GameConfig CRC computed engine=E9E42234 (/home/container/engine_i486.so)
+L 11/29/2026 - 00:42:49: GameConfig CRC computed server=09101E8B (/home/container/cstrike/dlls/cs.so)
+L 11/29/2026 - 00:42:49: GameConfig CRC mismatch for game "*" section "*" library "engine" platform "<unknown>" expected ???????? got E9E42234
+L 11/29/2026 - 00:42:49: GameConfig CRC mismatch for game "*" section "*" library "engine" platform "linux" expected 48E4E4D5 got E9E42234
+L 11/29/2026 - 00:42:49: GameConfig CRC mismatch for game "*" section "*" library "engine" platform "<unknown>" expected ???????? got E9E42234
+L 11/29/2026 - 00:42:49: -------- Mapchange to de_dust2 --------
+L 11/29/2026 - 00:42:49: [nom.amxx] Loaded 24 active maps from addons/amxmodx/configs/maps.ini.
+L 11/29/2026 - 00:43:02: GameConfig CRC computed engine=E9E42234 (/home/container/engine_i486.so)
+L 11/29/2026 - 00:43:02: GameConfig CRC computed server=09101E8B (/home/container/cstrike/dlls/cs.so)
+L 11/29/2026 - 00:43:02: GameConfig CRC mismatch for game "*" section "*" library "engine" platform "<unknown>" expected ???????? got E9E42234
+L 11/29/2026 - 00:43:02: GameConfig CRC mismatch for game "*" section "*" library "engine" platform "linux" expected 48E4E4D5 got E9E42234
+L 11/29/2026 - 00:43:02: GameConfig CRC mismatch for game "*" section "*" library "engine" platform "<unknown>" expected ???????? got E9E42234
+L 11/29/2026 - 00:43:02: -------- Mapchange to de_dust2 --------
+L 11/29/2026 - 00:43:02: [nom.amxx] Loaded 24 active maps from addons/amxmodx/configs/maps.ini.
+L 11/29/2026 - 00:43:18: GameConfig CRC computed engine=E9E42234 (/home/container/engine_i486.so)
+L 11/29/2026 - 00:43:18: GameConfig CRC computed server=09101E8B (/home/container/cstrike/dlls/cs.so)
+L 11/29/2026 - 00:43:18: GameConfig CRC mismatch for game "*" section "*" library "engine" platform "<unknown>" expected ???????? got E9E42234
+L 11/29/2026 - 00:43:18: GameConfig CRC mismatch for game "*" section "*" library "engine" platform "linux" expected 48E4E4D5 got E9E42234
+L 11/29/2026 - 00:43:18: GameConfig CRC mismatch for game "*" section "*" library "engine" platform "<unknown>" expected ???????? got E9E42234
+L 11/29/2026 - 00:43:18: -------- Mapchange to de_dust2 --------
+L 11/29/2026 - 00:43:18: GameConfig CRC mismatch for game "*" section "*" library "server" platform "<unknown>" expected ???????? got 09101E8B
+L 11/29/2026 - 00:43:18: [nom.amxx] Loaded 24 active maps from addons/amxmodx/configs/maps.ini.
+L 11/29/2026 - 00:43:32: GameConfig CRC computed engine=E9E42234 (/home/container/engine_i486.so)
+L 11/29/2026 - 00:43:32: GameConfig CRC computed server=09101E8B (/home/container/cstrike/dlls/cs.so)
+L 11/29/2026 - 00:43:32: GameConfig CRC mismatch for game "*" section "*" library "engine" platform "<unknown>" expected ???????? got E9E42234
+L 11/29/2026 - 00:43:32: GameConfig CRC mismatch for game "*" section "*" library "engine" platform "linux" expected 48E4E4D5 got E9E42234
+L 11/29/2026 - 00:43:32: GameConfig CRC mismatch for game "*" section "*" library "engine" platform "<unknown>" expected ???????? got E9E42234
+L 11/29/2026 - 00:43:32: -------- Mapchange to de_dust2 --------
+L 11/29/2026 - 00:43:32: GameConfig CRC mismatch for game "*" section "*" library "server" platform "<unknown>" expected ???????? got 09101E8B
+L 11/29/2026 - 00:43:33: [nom.amxx] Loaded 24 active maps from addons/amxmodx/configs/maps.ini.
+L 11/29/2026 - 00:43:45: [admin.amxx] Login: "ᴀʟᴇᴊ | 愛<1><STEAM_0:0:5635930><>" became an admin (account "STEAM_0:0:5635930") (access "abcdefghijklmnopqrstuv") (address "38.137.179.10")
+L 11/29/2026 - 00:44:37: GameConfig CRC computed engine=E9E42234 (/home/container/engine_i486.so)
+L 11/29/2026 - 00:44:37: GameConfig CRC computed server=09101E8B (/home/container/cstrike/dlls/cs.so)
+L 11/29/2026 - 00:44:37: GameConfig CRC mismatch for game "*" section "*" library "engine" platform "<unknown>" expected ???????? got E9E42234
+L 11/29/2026 - 00:44:37: GameConfig CRC mismatch for game "*" section "*" library "engine" platform "linux" expected 48E4E4D5 got E9E42234
+L 11/29/2026 - 00:44:37: GameConfig CRC mismatch for game "*" section "*" library "engine" platform "<unknown>" expected ???????? got E9E42234
+L 11/29/2026 - 00:44:37: -------- Mapchange to de_dust2 --------
+L 11/29/2026 - 00:44:38: GameConfig CRC mismatch for game "*" section "*" library "server" platform "<unknown>" expected ???????? got 09101E8B
+L 11/29/2026 - 00:44:40: GameConfig CRC computed engine=E9E42234 (/home/container/engine_i486.so)
+L 11/29/2026 - 00:44:40: GameConfig CRC computed server=09101E8B (/home/container/cstrike/dlls/cs.so)
+L 11/29/2026 - 00:44:40: GameConfig CRC mismatch for game "*" section "*" library "engine" platform "<unknown>" expected ???????? got E9E42234
+L 11/29/2026 - 00:44:40: GameConfig CRC mismatch for game "*" section "*" library "engine" platform "linux" expected 48E4E4D5 got E9E42234
+L 11/29/2026 - 00:44:40: GameConfig CRC mismatch for game "*" section "*" library "engine" platform "<unknown>" expected ???????? got E9E42234
+L 11/29/2026 - 00:44:40: -------- Mapchange to de_dust2 --------
+L 11/29/2026 - 00:44:40: GameConfig CRC mismatch for game "*" section "*" library "server" platform "<unknown>" expected ???????? got 09101E8B
+L 11/29/2026 - 00:45:08: GameConfig CRC computed engine=E9E42234 (/home/container/engine_i486.so)
+L 11/29/2026 - 00:45:08: GameConfig CRC computed server=09101E8B (/home/container/cstrike/dlls/cs.so)
+L 11/29/2026 - 00:45:08: GameConfig CRC mismatch for game "*" section "*" library "engine" platform "<unknown>" expected ???????? got E9E42234
+L 11/29/2026 - 00:45:08: GameConfig CRC mismatch for game "*" section "*" library "engine" platform "linux" expected 48E4E4D5 got E9E42234
+L 11/29/2026 - 00:45:08: GameConfig CRC mismatch for game "*" section "*" library "engine" platform "<unknown>" expected ???????? got E9E42234
+L 11/29/2026 - 00:45:08: -------- Mapchange to de_dust2 --------
+L 11/29/2026 - 00:45:08: GameConfig CRC mismatch for game "*" section "*" library "server" platform "<unknown>" expected ???????? got 09101E8B
+L 11/29/2026 - 00:45:08: [nom.amxx] Loaded 24 active maps from addons/amxmodx/configs/maps.ini.
+L 11/29/2026 - 00:45:45: [admin.amxx] Login: "ᴀʟᴇᴊ | 愛<1><STEAM_0:0:5635930><>" became an admin (account "STEAM_0:0:5635930") (access "abcdefghijklmnopqrstuv") (address "38.137.179.10")
+L 11/29/2026 - 00:51:50: [admincmd.amxx] Cmd: "ᴀʟᴇᴊ | 愛<1><STEAM_0:0:5635930><>" server console (cmdline "11221122")
+L 11/29/2026 - 00:52:13: [admincmd.amxx] Cmd: "ᴀʟᴇᴊ | 愛<1><STEAM_0:0:5635930><>" set cvar (name "sv_gravity") (value "400")
+L 11/29/2026 - 01:06:20: GameConfig CRC computed engine=E9E42234 (/home/container/engine_i486.so)
+L 11/29/2026 - 01:06:20: GameConfig CRC computed server=09101E8B (/home/container/cstrike/dlls/cs.so)
+L 11/29/2026 - 01:06:20: GameConfig CRC mismatch for game "*" section "*" library "engine" platform "<unknown>" expected ???????? got E9E42234
+L 11/29/2026 - 01:06:20: GameConfig CRC mismatch for game "*" section "*" library "engine" platform "linux" expected 48E4E4D5 got E9E42234
+L 11/29/2026 - 01:06:20: GameConfig CRC mismatch for game "*" section "*" library "engine" platform "<unknown>" expected ???????? got E9E42234
+L 11/29/2026 - 01:06:20: -------- Mapchange to de_dust2 --------
+L 11/29/2026 - 01:06:20: GameConfig CRC mismatch for game "*" section "*" library "server" platform "<unknown>" expected ???????? got 09101E8B
+L 11/29/2026 - 01:06:20: [nom.amxx] Loaded 24 active maps from addons/amxmodx/configs/maps.ini.
+L 11/29/2026 - 01:06:27: [admin.amxx] Login: "ᴀʟᴇᴊ | 愛<1><STEAM_0:0:5635930><>" became an admin (account "STEAM_0:0:5635930") (access "abcdefghijklmnopqrstuv") (address "38.137.179.10")
+L 11/29/2026 - 01:10:14: [adminchat.amxx] Chat: "ᴀʟᴇᴊ | 愛<1><STEAM_0:0:5635930><>" tsay " hola"
+L 11/29/2026 - 01:10:18: [adminchat.amxx] Chat: "ᴀʟᴇᴊ | 愛<1><STEAM_0:0:5635930><>" tsay "hola"
+L 11/29/2026 - 01:25:28: -------- Mapchange to cs_militia --------
+L 11/29/2026 - 01:25:28: [nom.amxx] Loaded 24 active maps from addons/amxmodx/configs/maps.ini.
+L 11/29/2026 - 01:25:28: [admin.amxx] Login: "ᴀʟᴇᴊ | 愛<1><STEAM_0:0:5635930><>" became an admin (account "STEAM_0:0:5635930") (access "abcdefghijklmnopqrstuv") (address "38.137.179.10")
+L 11/29/2026 - 01:43:15: [admincmd.amxx] Cmd: "ᴀʟᴇᴊ | 愛<1><STEAM_0:0:5635930><>" changelevel "de_c4"
+L 11/29/2026 - 01:43:17: -------- Mapchange to de_c4 --------
+L 11/29/2026 - 01:43:17: [nom.amxx] Loaded 25 active maps from addons/amxmodx/configs/maps.ini.
+L 11/29/2026 - 01:43:17: [admin.amxx] Login: "ᴀʟᴇᴊ | 愛<1><STEAM_0:0:5635930><>" became an admin (account "STEAM_0:0:5635930") (access "abcdefghijklmnopqrstuv") (address "38.137.179.10")
+L 11/29/2026 - 01:46:08: [admincmd.amxx] Cmd: "ᴀʟᴇᴊ | 愛<1><STEAM_0:0:5635930><>" changelevel "aim_ak-colt"
+L 11/29/2026 - 01:46:10: -------- Mapchange to aim_ak-colt --------
+L 11/29/2026 - 01:46:10: [nom.amxx] Loaded 25 active maps from addons/amxmodx/configs/maps.ini.
+L 11/29/2026 - 01:46:10: [admin.amxx] Login: "ᴀʟᴇᴊ | 愛<1><STEAM_0:0:5635930><>" became an admin (account "STEAM_0:0:5635930") (access "abcdefghijklmnopqrstuv") (address "38.137.179.10")
+L 11/29/2026 - 01:47:10: [pluginmenu.amxx] Cmd: "ᴀʟᴇᴊ | 愛<1><STEAM_0:0:5635930><>" set cvar (name "recoil_control_version") (value "020")
+L 11/29/2026 - 01:47:22: [pluginmenu.amxx] Cmd: "ᴀʟᴇᴊ | 愛<1><STEAM_0:0:5635930><>" set cvar (name "amx_recoil_p228") (value "0")
+L 11/29/2026 - 01:47:28: [pluginmenu.amxx] Cmd: "ᴀʟᴇᴊ | 愛<1><STEAM_0:0:5635930><>" set cvar (name "recoil_control_version") (value "00")
+L 11/29/2026 - 01:48:21: [pluginmenu.amxx] Cmd: "ᴀʟᴇᴊ | 愛<1><STEAM_0:0:5635930><>" set cvar (name "amx_recoil_all") (value "000")
+L 11/29/2026 - 01:48:33: [pluginmenu.amxx] Cmd: "ᴀʟᴇᴊ | 愛<1><STEAM_0:0:5635930><>" set cvar (name "recoil_control_version") (value "1.0")
+L 11/29/2026 - 01:48:36: [pluginmenu.amxx] Cmd: "ᴀʟᴇᴊ | 愛<1><STEAM_0:0:5635930><>" set cvar (name "amx_recoil_p228") (value "1.0")
+L 11/29/2026 - 01:48:44: [pluginmenu.amxx] Cmd: "ᴀʟᴇᴊ | 愛<1><STEAM_0:0:5635930><>" set cvar (name "amx_recoil_all") (value "0.0")
+L 11/29/2026 - 01:49:21: [pluginmenu.amxx] Cmd: "ᴀʟᴇᴊ | 愛<1><STEAM_0:0:5635930><>" set cvar (name "amx_recoil_ak47") (value "0.0")
+L 11/29/2026 - 01:49:33: [admincmd.amxx] Cmd: "ᴀʟᴇᴊ | 愛<1><STEAM_0:0:5635930><>" changelevel "aim_ak-colt"
+L 11/29/2026 - 01:49:35: -------- Mapchange to aim_ak-colt --------
+L 11/29/2026 - 01:49:35: [nom.amxx] Loaded 25 active maps from addons/amxmodx/configs/maps.ini.
+L 11/29/2026 - 01:49:35: [admin.amxx] Login: "ᴀʟᴇᴊ | 愛<1><STEAM_0:0:5635930><>" became an admin (account "STEAM_0:0:5635930") (access "abcdefghijklmnopqrstuv") (address "38.137.179.10")
+L 11/29/2026 - 01:52:52: [admincmd.amxx] Cmd: "ᴀʟᴇᴊ | 愛<1><STEAM_0:0:5635930><>" changelevel "de_c4"
+L 11/29/2026 - 01:52:55: -------- Mapchange to de_c4 --------
+L 11/29/2026 - 01:52:55: [nom.amxx] Loaded 25 active maps from addons/amxmodx/configs/maps.ini.
+L 11/29/2026 - 01:52:55: [admin.amxx] Login: "ᴀʟᴇᴊ | 愛<1><STEAM_0:0:5635930><>" became an admin (account "STEAM_0:0:5635930") (access "abcdefghijklmnopqrstuv") (address "38.137.179.10")
+L 11/29/2026 - 02:10:54: [mapchooser.amxx] Vote: Voting for the nextmap started
+L 11/29/2026 - 02:11:09: [mapchooser.amxx] Vote: Voting for the nextmap finished. The nextmap will be cs_siege
+L 11/29/2026 - 02:13:03: -------- Mapchange to cs_siege --------
+L 11/29/2026 - 02:13:03: [nom.amxx] Loaded 25 active maps from addons/amxmodx/configs/maps.ini.
+L 11/29/2026 - 02:31:02: [mapchooser.amxx] Vote: Voting for the nextmap started
+L 11/29/2026 - 02:31:17: [mapchooser.amxx] Vote: Voting for the nextmap finished. The nextmap will be de_cbble
+L 11/29/2026 - 02:33:11: -------- Mapchange to de_cbble --------
+L 11/29/2026 - 02:33:11: [nom.amxx] Loaded 25 active maps from addons/amxmodx/configs/maps.ini.
+L 11/29/2026 - 02:51:10: [mapchooser.amxx] Vote: Voting for the nextmap started
+L 11/29/2026 - 02:51:25: [mapchooser.amxx] Vote: Voting for the nextmap finished. The nextmap will be de_dust
+L 11/29/2026 - 02:53:19: -------- Mapchange to de_dust --------
+L 11/29/2026 - 02:53:20: [nom.amxx] Loaded 25 active maps from addons/amxmodx/configs/maps.ini.
+L 11/29/2026 - 03:11:19: [mapchooser.amxx] Vote: Voting for the nextmap started
+L 11/29/2026 - 03:11:34: [mapchooser.amxx] Vote: Voting for the nextmap finished. The nextmap will be cs_747
+L 11/29/2026 - 03:13:28: -------- Mapchange to cs_747 --------
+L 11/29/2026 - 03:13:28: [nom.amxx] Loaded 25 active maps from addons/amxmodx/configs/maps.ini.
+L 11/29/2026 - 03:31:27: [mapchooser.amxx] Vote: Voting for the nextmap started
+L 11/29/2026 - 03:31:42: [mapchooser.amxx] Vote: Voting for the nextmap finished. The nextmap will be de_prodigy
+L 11/29/2026 - 03:33:36: -------- Mapchange to de_prodigy --------
+L 11/29/2026 - 03:33:36: [nom.amxx] Loaded 25 active maps from addons/amxmodx/configs/maps.ini.
+L 11/29/2026 - 03:51:35: [mapchooser.amxx] Vote: Voting for the nextmap started
+L 11/29/2026 - 03:51:50: [mapchooser.amxx] Vote: Voting for the nextmap finished. The nextmap will be cs_assault
+L 11/29/2026 - 03:53:07: GameConfig CRC computed engine=E9E42234 (/home/container/engine_i486.so)
+L 11/29/2026 - 03:53:07: GameConfig CRC computed server=09101E8B (/home/container/cstrike/dlls/cs.so)
+L 11/29/2026 - 03:53:07: GameConfig CRC mismatch for game "*" section "*" library "engine" platform "<unknown>" expected ???????? got E9E42234
+L 11/29/2026 - 03:53:07: GameConfig CRC mismatch for game "*" section "*" library "engine" platform "linux" expected 48E4E4D5 got E9E42234
+L 11/29/2026 - 03:53:07: GameConfig CRC mismatch for game "*" section "*" library "engine" platform "<unknown>" expected ???????? got E9E42234
+L 11/29/2026 - 03:53:07: -------- Mapchange to de_dust2 --------
+L 11/29/2026 - 03:53:07: GameConfig CRC mismatch for game "*" section "*" library "server" platform "<unknown>" expected ???????? got 09101E8B
+L 11/29/2026 - 03:53:07: [nom.amxx] Loaded 25 active maps from addons/amxmodx/configs/maps.ini.
+L 11/29/2026 - 03:53:37: [admin.amxx] Login: "ᴀʟᴇᴊ | 愛<1><STEAM_0:0:5635930><>" became an admin (account "STEAM_0:0:5635930") (access "abcdefghijklmnopqrstuv") (address "38.137.179.10")
+L 11/29/2026 - 04:01:28: -------- Mapchange to de_aztec --------
+L 11/29/2026 - 04:01:28: [nom.amxx] Loaded 25 active maps from addons/amxmodx/configs/maps.ini.
+L 11/29/2026 - 04:01:29: [admin.amxx] Login: "ᴀʟᴇᴊ | 愛<1><STEAM_0:0:5635930><>" became an admin (account "STEAM_0:0:5635930") (access "abcdefghijklmnopqrstuv") (address "38.137.179.10")
+L 11/29/2026 - 04:05:09: GameConfig CRC computed engine=E9E42234 (/home/container/engine_i486.so)
+L 11/29/2026 - 04:05:09: GameConfig CRC computed server=09101E8B (/home/container/cstrike/dlls/cs.so)
+L 11/29/2026 - 04:05:09: GameConfig CRC mismatch for game "*" section "*" library "engine" platform "<unknown>" expected ???????? got E9E42234
+L 11/29/2026 - 04:05:09: GameConfig CRC mismatch for game "*" section "*" library "engine" platform "linux" expected 48E4E4D5 got E9E42234
+L 11/29/2026 - 04:05:09: GameConfig CRC mismatch for game "*" section "*" library "engine" platform "<unknown>" expected ???????? got E9E42234
+L 11/29/2026 - 04:05:09: -------- Mapchange to de_dust2 --------
+L 11/29/2026 - 04:05:09: GameConfig CRC mismatch for game "*" section "*" library "server" platform "<unknown>" expected ???????? got 09101E8B
+L 11/29/2026 - 04:05:09: [nom.amxx] Loaded 25 active maps from addons/amxmodx/configs/maps.ini.
+L 11/29/2026 - 04:06:25: [admin.amxx] Login: "ᴀʟᴇᴊ | 愛<1><STEAM_0:0:5635930><>" became an admin (account "STEAM_0:0:5635930") (access "abcdefghijklmnopqrstuv") (address "38.137.179.10")
+L 11/29/2026 - 04:07:06: [admin.amxx] Login: "ᴀʟᴇᴊ | 愛<2><STEAM_0:0:5635930><>" became an admin (account "STEAM_0:0:5635930") (access "abcdefghijklmnopqrstuv") (address "38.137.179.10")
+L 11/29/2026 - 04:10:19: -------- Mapchange to de_vertigo --------
+L 11/29/2026 - 04:10:19: [nom.amxx] Loaded 25 active maps from addons/amxmodx/configs/maps.ini.
+L 11/29/2026 - 04:10:19: [admin.amxx] Login: "ᴀʟᴇᴊ | 愛<2><STEAM_0:0:5635930><>" became an admin (account "STEAM_0:0:5635930") (access "abcdefghijklmnopqrstuv") (address "38.137.179.10")
+L 11/29/2026 - 04:13:55: -------- Mapchange to de_inferno --------
+L 11/29/2026 - 04:13:55: [nom.amxx] Loaded 25 active maps from addons/amxmodx/configs/maps.ini.
+L 11/29/2026 - 04:13:55: [admin.amxx] Login: "ᴀʟᴇᴊ | 愛<2><STEAM_0:0:5635930><>" became an admin (account "STEAM_0:0:5635930") (access "abcdefghijklmnopqrstuv") (address "38.137.179.10")
+L 11/29/2026 - 04:19:10: GameConfig CRC computed engine=E9E42234 (/home/container/engine_i486.so)
+L 11/29/2026 - 04:19:10: GameConfig CRC computed server=09101E8B (/home/container/cstrike/dlls/cs.so)
+L 11/29/2026 - 04:19:10: GameConfig CRC mismatch for game "*" section "*" library "engine" platform "<unknown>" expected ???????? got E9E42234
+L 11/29/2026 - 04:19:10: GameConfig CRC mismatch for game "*" section "*" library "engine" platform "linux" expected 48E4E4D5 got E9E42234
+L 11/29/2026 - 04:19:10: GameConfig CRC mismatch for game "*" section "*" library "engine" platform "<unknown>" expected ???????? got E9E42234
+L 11/29/2026 - 04:19:10: -------- Mapchange to de_dust2 --------
+L 11/29/2026 - 04:19:10: GameConfig CRC mismatch for game "*" section "*" library "server" platform "<unknown>" expected ???????? got 09101E8B
+L 11/29/2026 - 04:19:10: [nom.amxx] Loaded 25 active maps from addons/amxmodx/configs/maps.ini.
+L 11/29/2026 - 04:19:15: [admin.amxx] Login: "ᴀʟᴇᴊ | 愛<1><STEAM_0:0:5635930><>" became an admin (account "STEAM_0:0:5635930") (access "abcdefghijklmnopqrstuv") (address "38.137.179.10")
+L 11/29/2026 - 04:22:53: -------- Mapchange to de_prodigy --------
+L 11/29/2026 - 04:22:53: [nom.amxx] Loaded 25 active maps from addons/amxmodx/configs/maps.ini.
+L 11/29/2026 - 04:40:52: [mapchooser.amxx] Vote: Voting for the nextmap started
+L 11/29/2026 - 04:41:07: [mapchooser.amxx] Vote: Voting for the nextmap finished. The nextmap will be cs_havana
+L 11/29/2026 - 04:43:01: -------- Mapchange to cs_havana --------
+L 11/29/2026 - 04:43:01: [nom.amxx] Loaded 25 active maps from addons/amxmodx/configs/maps.ini.
+L 11/29/2026 - 05:01:01: [mapchooser.amxx] Vote: Voting for the nextmap started
+L 11/29/2026 - 05:01:16: [mapchooser.amxx] Vote: Voting for the nextmap finished. The nextmap will be de_chateau
+L 11/29/2026 - 05:03:10: -------- Mapchange to de_chateau --------
+L 11/29/2026 - 05:03:10: [nom.amxx] Loaded 25 active maps from addons/amxmodx/configs/maps.ini.
+L 11/29/2026 - 05:21:09: [mapchooser.amxx] Vote: Voting for the nextmap started
+L 11/29/2026 - 05:21:24: [mapchooser.amxx] Vote: Voting for the nextmap finished. The nextmap will be de_aztec
+L 11/29/2026 - 05:23:18: -------- Mapchange to de_aztec --------
+L 11/29/2026 - 05:23:18: [nom.amxx] Loaded 25 active maps from addons/amxmodx/configs/maps.ini.
+L 11/29/2026 - 05:41:17: [mapchooser.amxx] Vote: Voting for the nextmap started
+L 11/29/2026 - 05:41:32: [mapchooser.amxx] Vote: Voting for the nextmap finished. The nextmap will be as_oilrig
+L 11/29/2026 - 05:43:26: -------- Mapchange to as_oilrig --------
+L 11/29/2026 - 05:43:26: [nom.amxx] Loaded 25 active maps from addons/amxmodx/configs/maps.ini.
+L 11/29/2026 - 06:01:25: [mapchooser.amxx] Vote: Voting for the nextmap started
+L 11/29/2026 - 06:01:41: [mapchooser.amxx] Vote: Voting for the nextmap finished. The nextmap will be cs_siege
+L 11/29/2026 - 06:03:35: -------- Mapchange to cs_siege --------
+L 11/29/2026 - 06:03:35: [nom.amxx] Loaded 25 active maps from addons/amxmodx/configs/maps.ini.
+L 11/29/2026 - 06:21:34: [mapchooser.amxx] Vote: Voting for the nextmap started
+L 11/29/2026 - 06:21:49: [mapchooser.amxx] Vote: Voting for the nextmap finished. The nextmap will be de_cbble
+L 11/29/2026 - 06:23:43: -------- Mapchange to de_cbble --------
+L 11/29/2026 - 06:23:43: [nom.amxx] Loaded 25 active maps from addons/amxmodx/configs/maps.ini.
+L 11/29/2026 - 06:41:42: [mapchooser.amxx] Vote: Voting for the nextmap started
+L 11/29/2026 - 06:41:57: [mapchooser.amxx] Vote: Voting for the nextmap finished. The nextmap will be de_dust
+L 11/29/2026 - 06:43:51: -------- Mapchange to de_dust --------
+L 11/29/2026 - 06:43:51: [nom.amxx] Loaded 25 active maps from addons/amxmodx/configs/maps.ini.
+L 11/29/2026 - 07:01:50: [mapchooser.amxx] Vote: Voting for the nextmap started
+L 11/29/2026 - 07:02:05: [mapchooser.amxx] Vote: Voting for the nextmap finished. The nextmap will be cs_747
+L 11/29/2026 - 07:04:00: -------- Mapchange to cs_747 --------
+L 11/29/2026 - 07:04:00: [nom.amxx] Loaded 25 active maps from addons/amxmodx/configs/maps.ini.
+L 11/29/2026 - 07:21:59: [mapchooser.amxx] Vote: Voting for the nextmap started
+L 11/29/2026 - 07:22:14: [mapchooser.amxx] Vote: Voting for the nextmap finished. The nextmap will be de_prodigy
+L 11/29/2026 - 07:24:08: -------- Mapchange to de_prodigy --------
+L 11/29/2026 - 07:24:08: [nom.amxx] Loaded 25 active maps from addons/amxmodx/configs/maps.ini.
+L 11/29/2026 - 07:42:07: [mapchooser.amxx] Vote: Voting for the nextmap started
+L 11/29/2026 - 07:42:22: [mapchooser.amxx] Vote: Voting for the nextmap finished. The nextmap will be cs_assault
+L 11/29/2026 - 07:44:16: -------- Mapchange to cs_assault --------
+L 11/29/2026 - 07:44:16: [nom.amxx] Loaded 25 active maps from addons/amxmodx/configs/maps.ini.
+L 11/29/2026 - 08:02:15: [mapchooser.amxx] Vote: Voting for the nextmap started
+L 11/29/2026 - 08:02:30: [mapchooser.amxx] Vote: Voting for the nextmap finished. The nextmap will be cs_office
+L 11/29/2026 - 08:04:24: -------- Mapchange to cs_office --------
+L 11/29/2026 - 08:04:25: [nom.amxx] Loaded 25 active maps from addons/amxmodx/configs/maps.ini.
+L 11/29/2026 - 08:22:24: [mapchooser.amxx] Vote: Voting for the nextmap started
+L 11/29/2026 - 08:22:39: [mapchooser.amxx] Vote: Voting for the nextmap finished. The nextmap will be cs_italy
+L 11/29/2026 - 08:24:33: -------- Mapchange to cs_italy --------
+L 11/29/2026 - 08:24:33: [nom.amxx] Loaded 25 active maps from addons/amxmodx/configs/maps.ini.
+L 11/29/2026 - 08:42:32: [mapchooser.amxx] Vote: Voting for the nextmap started
+L 11/29/2026 - 08:42:47: [mapchooser.amxx] Vote: Voting for the nextmap finished. The nextmap will be cs_backalley
+L 11/29/2026 - 08:44:41: -------- Mapchange to cs_backalley --------
+L 11/29/2026 - 08:44:41: [nom.amxx] Loaded 25 active maps from addons/amxmodx/configs/maps.ini.
+L 11/29/2026 - 09:02:40: [mapchooser.amxx] Vote: Voting for the nextmap started
+L 11/29/2026 - 09:02:55: [mapchooser.amxx] Vote: Voting for the nextmap finished. The nextmap will be cs_militia
+L 11/29/2026 - 09:04:49: -------- Mapchange to cs_militia --------
+L 11/29/2026 - 09:04:50: [nom.amxx] Loaded 25 active maps from addons/amxmodx/configs/maps.ini.
+L 11/29/2026 - 09:22:49: [mapchooser.amxx] Vote: Voting for the nextmap started
+L 11/29/2026 - 09:23:04: [mapchooser.amxx] Vote: Voting for the nextmap finished. The nextmap will be de_train
+L 11/29/2026 - 09:24:58: -------- Mapchange to de_train --------
+L 11/29/2026 - 09:24:58: [nom.amxx] Loaded 25 active maps from addons/amxmodx/configs/maps.ini.
+L 11/29/2026 - 09:42:57: [mapchooser.amxx] Vote: Voting for the nextmap started
+L 11/29/2026 - 09:43:12: [mapchooser.amxx] Vote: Voting for the nextmap finished. The nextmap will be de_c4
+L 11/29/2026 - 09:45:06: -------- Mapchange to de_c4 --------
+L 11/29/2026 - 09:45:06: [nom.amxx] Loaded 25 active maps from addons/amxmodx/configs/maps.ini.
+L 11/29/2026 - 10:03:05: [mapchooser.amxx] Vote: Voting for the nextmap started
+L 11/29/2026 - 10:03:20: [mapchooser.amxx] Vote: Voting for the nextmap finished. The nextmap will be de_airstrip
+L 11/29/2026 - 10:05:14: -------- Mapchange to de_airstrip --------
+L 11/29/2026 - 10:05:15: [nom.amxx] Loaded 25 active maps from addons/amxmodx/configs/maps.ini.
+L 11/29/2026 - 10:23:14: [mapchooser.amxx] Vote: Voting for the nextmap started
+L 11/29/2026 - 10:23:29: [mapchooser.amxx] Vote: Voting for the nextmap finished. The nextmap will be cs_havana
+L 11/29/2026 - 10:25:23: -------- Mapchange to cs_havana --------
+L 11/29/2026 - 10:25:23: [nom.amxx] Loaded 25 active maps from addons/amxmodx/configs/maps.ini.
+L 11/29/2026 - 10:43:22: [mapchooser.amxx] Vote: Voting for the nextmap started
+L 11/29/2026 - 10:43:37: [mapchooser.amxx] Vote: Voting for the nextmap finished. The nextmap will be de_chateau
+L 11/29/2026 - 10:45:31: -------- Mapchange to de_chateau --------
+L 11/29/2026 - 10:45:31: [nom.amxx] Loaded 25 active maps from addons/amxmodx/configs/maps.ini.
+L 11/29/2026 - 11:03:30: [mapchooser.amxx] Vote: Voting for the nextmap started
+L 11/29/2026 - 11:03:45: [mapchooser.amxx] Vote: Voting for the nextmap finished. The nextmap will be de_aztec
+L 11/29/2026 - 11:05:39: -------- Mapchange to de_aztec --------
+L 11/29/2026 - 11:05:39: [nom.amxx] Loaded 25 active maps from addons/amxmodx/configs/maps.ini.
+L 11/29/2026 - 11:23:39: [mapchooser.amxx] Vote: Voting for the nextmap started
+L 11/29/2026 - 11:23:54: [mapchooser.amxx] Vote: Voting for the nextmap finished. The nextmap will be as_oilrig
+L 11/29/2026 - 11:25:48: -------- Mapchange to as_oilrig --------
+L 11/29/2026 - 11:25:48: [nom.amxx] Loaded 25 active maps from addons/amxmodx/configs/maps.ini.
+L 11/29/2026 - 11:43:47: [mapchooser.amxx] Vote: Voting for the nextmap started
+L 11/29/2026 - 11:44:02: [mapchooser.amxx] Vote: Voting for the nextmap finished. The nextmap will be cs_siege
+L 11/29/2026 - 11:45:56: -------- Mapchange to cs_siege --------
+L 11/29/2026 - 11:45:56: [nom.amxx] Loaded 25 active maps from addons/amxmodx/configs/maps.ini.
+L 11/29/2026 - 12:03:55: [mapchooser.amxx] Vote: Voting for the nextmap started
+L 11/29/2026 - 12:04:10: [mapchooser.amxx] Vote: Voting for the nextmap finished. The nextmap will be de_cbble
+L 11/29/2026 - 12:06:04: -------- Mapchange to de_cbble --------
+L 11/29/2026 - 12:06:04: [nom.amxx] Loaded 25 active maps from addons/amxmodx/configs/maps.ini.
+L 11/29/2026 - 12:24:04: [mapchooser.amxx] Vote: Voting for the nextmap started
+L 11/29/2026 - 12:24:19: [mapchooser.amxx] Vote: Voting for the nextmap finished. The nextmap will be de_dust
+L 11/29/2026 - 12:26:13: -------- Mapchange to de_dust --------
+L 11/29/2026 - 12:26:13: [nom.amxx] Loaded 25 active maps from addons/amxmodx/configs/maps.ini.
+L 11/29/2026 - 12:44:12: [mapchooser.amxx] Vote: Voting for the nextmap started
+L 11/29/2026 - 12:44:27: [mapchooser.amxx] Vote: Voting for the nextmap finished. The nextmap will be cs_747
+L 11/29/2026 - 12:46:21: -------- Mapchange to cs_747 --------
+L 11/29/2026 - 12:46:21: [nom.amxx] Loaded 25 active maps from addons/amxmodx/configs/maps.ini.
+L 11/29/2026 - 13:04:20: [mapchooser.amxx] Vote: Voting for the nextmap started
+L 11/29/2026 - 13:04:35: [mapchooser.amxx] Vote: Voting for the nextmap finished. The nextmap will be de_prodigy
+L 11/29/2026 - 13:06:29: -------- Mapchange to de_prodigy --------
+L 11/29/2026 - 13:06:29: [nom.amxx] Loaded 25 active maps from addons/amxmodx/configs/maps.ini.
+L 11/29/2026 - 13:24:28: [mapchooser.amxx] Vote: Voting for the nextmap started
+L 11/29/2026 - 13:24:44: [mapchooser.amxx] Vote: Voting for the nextmap finished. The nextmap will be cs_assault
+L 11/29/2026 - 13:26:37: -------- Mapchange to cs_assault --------
+L 11/29/2026 - 13:26:38: [nom.amxx] Loaded 25 active maps from addons/amxmodx/configs/maps.ini.
+L 11/29/2026 - 13:44:37: [mapchooser.amxx] Vote: Voting for the nextmap started
+L 11/29/2026 - 13:44:52: [mapchooser.amxx] Vote: Voting for the nextmap finished. The nextmap will be cs_office
+L 11/29/2026 - 13:46:46: -------- Mapchange to cs_office --------
+L 11/29/2026 - 13:46:46: [nom.amxx] Loaded 25 active maps from addons/amxmodx/configs/maps.ini.
+L 11/29/2026 - 14:04:45: [mapchooser.amxx] Vote: Voting for the nextmap started
+L 11/29/2026 - 14:05:00: [mapchooser.amxx] Vote: Voting for the nextmap finished. The nextmap will be cs_italy
+L 11/29/2026 - 14:06:54: -------- Mapchange to cs_italy --------
+L 11/29/2026 - 14:06:54: [nom.amxx] Loaded 25 active maps from addons/amxmodx/configs/maps.ini.
+L 11/29/2026 - 14:24:53: [mapchooser.amxx] Vote: Voting for the nextmap started
+L 11/29/2026 - 14:25:08: [mapchooser.amxx] Vote: Voting for the nextmap finished. The nextmap will be cs_backalley
+L 11/29/2026 - 14:27:02: -------- Mapchange to cs_backalley --------
+L 11/29/2026 - 14:27:03: [nom.amxx] Loaded 25 active maps from addons/amxmodx/configs/maps.ini.
+L 11/29/2026 - 14:45:02: [mapchooser.amxx] Vote: Voting for the nextmap started
+L 11/29/2026 - 14:45:17: [mapchooser.amxx] Vote: Voting for the nextmap finished. The nextmap will be cs_militia
+L 11/29/2026 - 14:47:11: -------- Mapchange to cs_militia --------
+L 11/29/2026 - 14:47:11: [nom.amxx] Loaded 25 active maps from addons/amxmodx/configs/maps.ini.
+L 11/29/2026 - 15:05:10: [mapchooser.amxx] Vote: Voting for the nextmap started
+L 11/29/2026 - 15:05:25: [mapchooser.amxx] Vote: Voting for the nextmap finished. The nextmap will be de_train
+L 11/29/2026 - 15:07:19: -------- Mapchange to de_train --------
+L 11/29/2026 - 15:07:19: [nom.amxx] Loaded 25 active maps from addons/amxmodx/configs/maps.ini.
+L 11/29/2026 - 15:25:18: [mapchooser.amxx] Vote: Voting for the nextmap started
+L 11/29/2026 - 15:25:33: [mapchooser.amxx] Vote: Voting for the nextmap finished. The nextmap will be de_c4
+L 11/29/2026 - 15:27:27: -------- Mapchange to de_c4 --------
+L 11/29/2026 - 15:27:28: [nom.amxx] Loaded 25 active maps from addons/amxmodx/configs/maps.ini.
+L 11/29/2026 - 15:45:27: [mapchooser.amxx] Vote: Voting for the nextmap started
+L 11/29/2026 - 15:45:42: [mapchooser.amxx] Vote: Voting for the nextmap finished. The nextmap will be de_airstrip
+L 11/29/2026 - 15:47:36: -------- Mapchange to de_airstrip --------
+L 11/29/2026 - 15:47:36: [nom.amxx] Loaded 25 active maps from addons/amxmodx/configs/maps.ini.
+L 11/29/2026 - 16:05:35: [mapchooser.amxx] Vote: Voting for the nextmap started
+L 11/29/2026 - 16:05:50: [mapchooser.amxx] Vote: Voting for the nextmap finished. The nextmap will be cs_havana
+L 11/29/2026 - 16:07:44: -------- Mapchange to cs_havana --------
+L 11/29/2026 - 16:07:44: [nom.amxx] Loaded 25 active maps from addons/amxmodx/configs/maps.ini.
+L 11/29/2026 - 16:25:43: [mapchooser.amxx] Vote: Voting for the nextmap started
+L 11/29/2026 - 16:25:58: [mapchooser.amxx] Vote: Voting for the nextmap finished. The nextmap will be de_chateau
+L 11/29/2026 - 16:27:52: -------- Mapchange to de_chateau --------
+L 11/29/2026 - 16:27:52: [nom.amxx] Loaded 25 active maps from addons/amxmodx/configs/maps.ini.
+L 11/29/2026 - 16:45:52: [mapchooser.amxx] Vote: Voting for the nextmap started
+L 11/29/2026 - 16:46:07: [mapchooser.amxx] Vote: Voting for the nextmap finished. The nextmap will be de_aztec
+L 11/29/2026 - 16:48:01: -------- Mapchange to de_aztec --------
+L 11/29/2026 - 16:48:01: [nom.amxx] Loaded 25 active maps from addons/amxmodx/configs/maps.ini.
+L 11/29/2026 - 17:06:00: [mapchooser.amxx] Vote: Voting for the nextmap started
+L 11/29/2026 - 17:06:15: [mapchooser.amxx] Vote: Voting for the nextmap finished. The nextmap will be as_oilrig
+L 11/29/2026 - 17:08:09: -------- Mapchange to as_oilrig --------
+L 11/29/2026 - 17:08:09: [nom.amxx] Loaded 25 active maps from addons/amxmodx/configs/maps.ini.
+L 11/29/2026 - 17:26:08: [mapchooser.amxx] Vote: Voting for the nextmap started
+L 11/29/2026 - 17:26:23: [mapchooser.amxx] Vote: Voting for the nextmap finished. The nextmap will be cs_siege
+L 11/29/2026 - 17:28:17: -------- Mapchange to cs_siege --------
+L 11/29/2026 - 17:28:17: [nom.amxx] Loaded 25 active maps from addons/amxmodx/configs/maps.ini.
+L 11/29/2026 - 17:46:16: [mapchooser.amxx] Vote: Voting for the nextmap started
+L 11/29/2026 - 17:46:32: [mapchooser.amxx] Vote: Voting for the nextmap finished. The nextmap will be de_cbble
+L 11/29/2026 - 17:48:26: -------- Mapchange to de_cbble --------
+L 11/29/2026 - 17:48:26: [nom.amxx] Loaded 25 active maps from addons/amxmodx/configs/maps.ini.
+L 11/29/2026 - 18:06:25: [mapchooser.amxx] Vote: Voting for the nextmap started
+L 11/29/2026 - 18:06:40: [mapchooser.amxx] Vote: Voting for the nextmap finished. The nextmap will be de_dust
+L 11/29/2026 - 18:08:34: -------- Mapchange to de_dust --------
+L 11/29/2026 - 18:08:34: [nom.amxx] Loaded 25 active maps from addons/amxmodx/configs/maps.ini.
+L 11/29/2026 - 18:26:33: [mapchooser.amxx] Vote: Voting for the nextmap started
+L 11/29/2026 - 18:26:48: [mapchooser.amxx] Vote: Voting for the nextmap finished. The nextmap will be cs_747
+L 11/29/2026 - 18:28:42: -------- Mapchange to cs_747 --------
+L 11/29/2026 - 18:28:42: [nom.amxx] Loaded 25 active maps from addons/amxmodx/configs/maps.ini.
+L 11/29/2026 - 18:46:41: [mapchooser.amxx] Vote: Voting for the nextmap started
+L 11/29/2026 - 18:46:56: [mapchooser.amxx] Vote: Voting for the nextmap finished. The nextmap will be de_prodigy
+L 11/29/2026 - 18:48:50: -------- Mapchange to de_prodigy --------
+L 11/29/2026 - 18:48:51: [nom.amxx] Loaded 25 active maps from addons/amxmodx/configs/maps.ini.
+L 11/29/2026 - 19:06:50: [mapchooser.amxx] Vote: Voting for the nextmap started
+L 11/29/2026 - 19:07:05: [mapchooser.amxx] Vote: Voting for the nextmap finished. The nextmap will be cs_assault
+L 11/29/2026 - 19:08:59: -------- Mapchange to cs_assault --------
+L 11/29/2026 - 19:08:59: [nom.amxx] Loaded 25 active maps from addons/amxmodx/configs/maps.ini.
+L 11/29/2026 - 19:26:58: [mapchooser.amxx] Vote: Voting for the nextmap started
+L 11/29/2026 - 19:27:13: [mapchooser.amxx] Vote: Voting for the nextmap finished. The nextmap will be cs_office
+L 11/29/2026 - 19:29:07: -------- Mapchange to cs_office --------
+L 11/29/2026 - 19:29:07: [nom.amxx] Loaded 25 active maps from addons/amxmodx/configs/maps.ini.
+L 11/29/2026 - 19:47:06: [mapchooser.amxx] Vote: Voting for the nextmap started
+L 11/29/2026 - 19:47:21: [mapchooser.amxx] Vote: Voting for the nextmap finished. The nextmap will be cs_italy
+L 11/29/2026 - 19:49:15: -------- Mapchange to cs_italy --------
+L 11/29/2026 - 19:49:15: [nom.amxx] Loaded 25 active maps from addons/amxmodx/configs/maps.ini.
+L 11/29/2026 - 20:07:15: [mapchooser.amxx] Vote: Voting for the nextmap started
+L 11/29/2026 - 20:07:30: [mapchooser.amxx] Vote: Voting for the nextmap finished. The nextmap will be cs_backalley
+L 11/29/2026 - 20:09:24: -------- Mapchange to cs_backalley --------
+L 11/29/2026 - 20:09:24: [nom.amxx] Loaded 25 active maps from addons/amxmodx/configs/maps.ini.
+L 11/29/2026 - 20:24:13: -------- Mapchange to de_dust2 --------
+L 11/29/2026 - 20:24:13: [nom.amxx] Loaded 25 active maps from addons/amxmodx/configs/maps.ini.
+L 11/29/2026 - 20:25:38: GameConfig CRC computed engine=E9E42234 (/home/container/engine_i486.so)
+L 11/29/2026 - 20:25:38: GameConfig CRC computed server=09101E8B (/home/container/cstrike/dlls/cs.so)
+L 11/29/2026 - 20:25:38: GameConfig CRC mismatch for game "*" section "*" library "engine" platform "<unknown>" expected ???????? got E9E42234
+L 11/29/2026 - 20:25:38: GameConfig CRC mismatch for game "*" section "*" library "engine" platform "linux" expected 48E4E4D5 got E9E42234
+L 11/29/2026 - 20:25:38: GameConfig CRC mismatch for game "*" section "*" library "engine" platform "<unknown>" expected ???????? got E9E42234
+L 11/29/2026 - 20:25:38: -------- Mapchange to de_dust2 --------
+L 11/29/2026 - 20:25:38: GameConfig CRC mismatch for game "*" section "*" library "server" platform "<unknown>" expected ???????? got 09101E8B
+L 11/29/2026 - 20:25:38: [nom.amxx] Loaded 25 active maps from addons/amxmodx/configs/maps.ini.
+L 11/29/2026 - 20:33:09: -------- Mapchange to as_oilrig --------
+L 11/29/2026 - 20:33:09: [nom.amxx] Loaded 25 active maps from addons/amxmodx/configs/maps.ini.
+L 11/29/2026 - 20:51:08: [mapchooser.amxx] Vote: Voting for the nextmap started
+L 11/29/2026 - 20:51:24: [mapchooser.amxx] Vote: Voting for the nextmap finished. The nextmap will be cs_havana
+L 11/29/2026 - 20:53:18: -------- Mapchange to cs_havana --------
+L 11/29/2026 - 20:53:18: [nom.amxx] Loaded 25 active maps from addons/amxmodx/configs/maps.ini.
+L 11/29/2026 - 21:11:17: [mapchooser.amxx] Vote: Voting for the nextmap started
+L 11/29/2026 - 21:11:32: [mapchooser.amxx] Vote: Voting for the nextmap finished. The nextmap will be de_chateau
+L 11/29/2026 - 21:13:26: -------- Mapchange to de_chateau --------
+L 11/29/2026 - 21:13:26: [nom.amxx] Loaded 25 active maps from addons/amxmodx/configs/maps.ini.
+L 11/29/2026 - 21:31:25: [mapchooser.amxx] Vote: Voting for the nextmap started
+L 11/29/2026 - 21:31:40: [mapchooser.amxx] Vote: Voting for the nextmap finished. The nextmap will be de_aztec
+L 11/29/2026 - 21:33:34: -------- Mapchange to de_aztec --------
+L 11/29/2026 - 21:33:34: [nom.amxx] Loaded 25 active maps from addons/amxmodx/configs/maps.ini.
+L 11/29/2026 - 21:51:33: [mapchooser.amxx] Vote: Voting for the nextmap started
+L 11/29/2026 - 21:51:48: [mapchooser.amxx] Vote: Voting for the nextmap finished. The nextmap will be as_oilrig
+L 11/29/2026 - 21:53:42: -------- Mapchange to as_oilrig --------
+L 11/29/2026 - 21:53:43: [nom.amxx] Loaded 25 active maps from addons/amxmodx/configs/maps.ini.
+L 11/29/2026 - 22:11:42: [mapchooser.amxx] Vote: Voting for the nextmap started
+L 11/29/2026 - 22:11:57: [mapchooser.amxx] Vote: Voting for the nextmap finished. The nextmap will be cs_siege
+L 11/29/2026 - 22:13:51: -------- Mapchange to cs_siege --------
+L 11/29/2026 - 22:13:51: [nom.amxx] Loaded 25 active maps from addons/amxmodx/configs/maps.ini.
+L 11/29/2026 - 22:31:50: [mapchooser.amxx] Vote: Voting for the nextmap started
+L 11/29/2026 - 22:32:05: [mapchooser.amxx] Vote: Voting for the nextmap finished. The nextmap will be de_cbble
+L 11/29/2026 - 22:33:59: -------- Mapchange to de_cbble --------
+L 11/29/2026 - 22:33:59: [nom.amxx] Loaded 25 active maps from addons/amxmodx/configs/maps.ini.
+L 11/29/2026 - 22:51:58: [mapchooser.amxx] Vote: Voting for the nextmap started
+L 11/29/2026 - 22:52:13: [mapchooser.amxx] Vote: Voting for the nextmap finished. The nextmap will be de_dust
+L 11/29/2026 - 22:54:07: -------- Mapchange to de_dust --------
+L 11/29/2026 - 22:54:08: [nom.amxx] Loaded 25 active maps from addons/amxmodx/configs/maps.ini.
+L 11/29/2026 - 23:12:07: [mapchooser.amxx] Vote: Voting for the nextmap started
+L 11/29/2026 - 23:12:22: [mapchooser.amxx] Vote: Voting for the nextmap finished. The nextmap will be cs_747
+L 11/29/2026 - 23:14:16: -------- Mapchange to cs_747 --------
+L 11/29/2026 - 23:14:16: [nom.amxx] Loaded 25 active maps from addons/amxmodx/configs/maps.ini.
+L 11/29/2026 - 23:32:15: [mapchooser.amxx] Vote: Voting for the nextmap started
+L 11/29/2026 - 23:32:30: [mapchooser.amxx] Vote: Voting for the nextmap finished. The nextmap will be de_prodigy
+L 11/29/2026 - 23:34:24: -------- Mapchange to de_prodigy --------
+L 11/29/2026 - 23:34:24: [nom.amxx] Loaded 25 active maps from addons/amxmodx/configs/maps.ini.
+L 11/29/2026 - 23:52:23: [mapchooser.amxx] Vote: Voting for the nextmap started
+L 11/29/2026 - 23:52:38: [mapchooser.amxx] Vote: Voting for the nextmap finished. The nextmap will be cs_assault
+L 11/29/2026 - 23:54:32: -------- Mapchange to cs_assault --------
+L 11/29/2026 - 23:54:32: [nom.amxx] Loaded 25 active maps from addons/amxmodx/configs/maps.ini.

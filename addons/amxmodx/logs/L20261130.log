@@ -1,0 +1,318 @@
+L 11/30/2026 - 00:12:32: [mapchooser.amxx] Vote: Voting for the nextmap started
+L 11/30/2026 - 00:12:47: [mapchooser.amxx] Vote: Voting for the nextmap finished. The nextmap will be cs_office
+L 11/30/2026 - 00:14:41: -------- Mapchange to cs_office --------
+L 11/30/2026 - 00:14:41: [nom.amxx] Loaded 25 active maps from addons/amxmodx/configs/maps.ini.
+L 11/30/2026 - 00:32:40: [mapchooser.amxx] Vote: Voting for the nextmap started
+L 11/30/2026 - 00:32:55: [mapchooser.amxx] Vote: Voting for the nextmap finished. The nextmap will be cs_italy
+L 11/30/2026 - 00:34:49: -------- Mapchange to cs_italy --------
+L 11/30/2026 - 00:34:49: [nom.amxx] Loaded 25 active maps from addons/amxmodx/configs/maps.ini.
+L 11/30/2026 - 00:52:48: [mapchooser.amxx] Vote: Voting for the nextmap started
+L 11/30/2026 - 00:53:03: [mapchooser.amxx] Vote: Voting for the nextmap finished. The nextmap will be cs_backalley
+L 11/30/2026 - 00:54:57: -------- Mapchange to cs_backalley --------
+L 11/30/2026 - 00:54:57: [nom.amxx] Loaded 25 active maps from addons/amxmodx/configs/maps.ini.
+L 11/30/2026 - 01:12:57: [mapchooser.amxx] Vote: Voting for the nextmap started
+L 11/30/2026 - 01:13:12: [mapchooser.amxx] Vote: Voting for the nextmap finished. The nextmap will be cs_militia
+L 11/30/2026 - 01:15:06: -------- Mapchange to cs_militia --------
+L 11/30/2026 - 01:15:06: [nom.amxx] Loaded 25 active maps from addons/amxmodx/configs/maps.ini.
+L 11/30/2026 - 01:33:05: [mapchooser.amxx] Vote: Voting for the nextmap started
+L 11/30/2026 - 01:33:20: [mapchooser.amxx] Vote: Voting for the nextmap finished. The nextmap will be de_train
+L 11/30/2026 - 01:35:14: -------- Mapchange to de_train --------
+L 11/30/2026 - 01:35:14: [nom.amxx] Loaded 25 active maps from addons/amxmodx/configs/maps.ini.
+L 11/30/2026 - 01:53:13: [mapchooser.amxx] Vote: Voting for the nextmap started
+L 11/30/2026 - 01:53:28: [mapchooser.amxx] Vote: Voting for the nextmap finished. The nextmap will be de_c4
+L 11/30/2026 - 01:55:22: -------- Mapchange to de_c4 --------
+L 11/30/2026 - 01:55:22: [nom.amxx] Loaded 25 active maps from addons/amxmodx/configs/maps.ini.
+L 11/30/2026 - 02:13:21: [mapchooser.amxx] Vote: Voting for the nextmap started
+L 11/30/2026 - 02:13:37: [mapchooser.amxx] Vote: Voting for the nextmap finished. The nextmap will be de_airstrip
+L 11/30/2026 - 02:15:30: -------- Mapchange to de_airstrip --------
+L 11/30/2026 - 02:15:31: [nom.amxx] Loaded 25 active maps from addons/amxmodx/configs/maps.ini.
+L 11/30/2026 - 02:33:30: [mapchooser.amxx] Vote: Voting for the nextmap started
+L 11/30/2026 - 02:33:45: [mapchooser.amxx] Vote: Voting for the nextmap finished. The nextmap will be cs_havana
+L 11/30/2026 - 02:35:39: -------- Mapchange to cs_havana --------
+L 11/30/2026 - 02:35:39: [nom.amxx] Loaded 25 active maps from addons/amxmodx/configs/maps.ini.
+L 11/30/2026 - 02:53:38: [mapchooser.amxx] Vote: Voting for the nextmap started
+L 11/30/2026 - 02:53:53: [mapchooser.amxx] Vote: Voting for the nextmap finished. The nextmap will be de_chateau
+L 11/30/2026 - 02:55:47: -------- Mapchange to de_chateau --------
+L 11/30/2026 - 02:55:47: [nom.amxx] Loaded 25 active maps from addons/amxmodx/configs/maps.ini.
+L 11/30/2026 - 03:13:46: [mapchooser.amxx] Vote: Voting for the nextmap started
+L 11/30/2026 - 03:14:02: [mapchooser.amxx] Vote: Voting for the nextmap finished. The nextmap will be de_aztec
+L 11/30/2026 - 03:15:55: -------- Mapchange to de_aztec --------
+L 11/30/2026 - 03:15:56: [nom.amxx] Loaded 25 active maps from addons/amxmodx/configs/maps.ini.
+L 11/30/2026 - 03:33:55: [mapchooser.amxx] Vote: Voting for the nextmap started
+L 11/30/2026 - 03:34:10: [mapchooser.amxx] Vote: Voting for the nextmap finished. The nextmap will be as_oilrig
+L 11/30/2026 - 03:36:04: -------- Mapchange to as_oilrig --------
+L 11/30/2026 - 03:36:04: [nom.amxx] Loaded 25 active maps from addons/amxmodx/configs/maps.ini.
+L 11/30/2026 - 03:54:03: [mapchooser.amxx] Vote: Voting for the nextmap started
+L 11/30/2026 - 03:54:18: [mapchooser.amxx] Vote: Voting for the nextmap finished. The nextmap will be cs_siege
+L 11/30/2026 - 03:56:12: -------- Mapchange to cs_siege --------
+L 11/30/2026 - 03:56:12: [nom.amxx] Loaded 25 active maps from addons/amxmodx/configs/maps.ini.
+L 11/30/2026 - 04:14:11: [mapchooser.amxx] Vote: Voting for the nextmap started
+L 11/30/2026 - 04:14:26: [mapchooser.amxx] Vote: Voting for the nextmap finished. The nextmap will be de_cbble
+L 11/30/2026 - 04:16:20: -------- Mapchange to de_cbble --------
+L 11/30/2026 - 04:16:21: [nom.amxx] Loaded 25 active maps from addons/amxmodx/configs/maps.ini.
+L 11/30/2026 - 04:34:20: [mapchooser.amxx] Vote: Voting for the nextmap started
+L 11/30/2026 - 04:34:35: [mapchooser.amxx] Vote: Voting for the nextmap finished. The nextmap will be de_dust
+L 11/30/2026 - 04:36:29: -------- Mapchange to de_dust --------
+L 11/30/2026 - 04:36:29: [nom.amxx] Loaded 25 active maps from addons/amxmodx/configs/maps.ini.
+L 11/30/2026 - 04:54:28: [mapchooser.amxx] Vote: Voting for the nextmap started
+L 11/30/2026 - 04:54:43: [mapchooser.amxx] Vote: Voting for the nextmap finished. The nextmap will be cs_747
+L 11/30/2026 - 04:56:37: -------- Mapchange to cs_747 --------
+L 11/30/2026 - 04:56:37: [nom.amxx] Loaded 25 active maps from addons/amxmodx/configs/maps.ini.
+L 11/30/2026 - 05:14:36: [mapchooser.amxx] Vote: Voting for the nextmap started
+L 11/30/2026 - 05:14:51: [mapchooser.amxx] Vote: Voting for the nextmap finished. The nextmap will be de_prodigy
+L 11/30/2026 - 05:16:45: -------- Mapchange to de_prodigy --------
+L 11/30/2026 - 05:16:45: [nom.amxx] Loaded 25 active maps from addons/amxmodx/configs/maps.ini.
+L 11/30/2026 - 05:34:45: [mapchooser.amxx] Vote: Voting for the nextmap started
+L 11/30/2026 - 05:35:00: [mapchooser.amxx] Vote: Voting for the nextmap finished. The nextmap will be cs_assault
+L 11/30/2026 - 05:36:54: -------- Mapchange to cs_assault --------
+L 11/30/2026 - 05:36:54: [nom.amxx] Loaded 25 active maps from addons/amxmodx/configs/maps.ini.
+L 11/30/2026 - 05:54:53: [mapchooser.amxx] Vote: Voting for the nextmap started
+L 11/30/2026 - 05:55:08: [mapchooser.amxx] Vote: Voting for the nextmap finished. The nextmap will be cs_office
+L 11/30/2026 - 05:57:02: -------- Mapchange to cs_office --------
+L 11/30/2026 - 05:57:02: [nom.amxx] Loaded 25 active maps from addons/amxmodx/configs/maps.ini.
+L 11/30/2026 - 06:15:01: [mapchooser.amxx] Vote: Voting for the nextmap started
+L 11/30/2026 - 06:15:16: [mapchooser.amxx] Vote: Voting for the nextmap finished. The nextmap will be cs_italy
+L 11/30/2026 - 06:17:10: -------- Mapchange to cs_italy --------
+L 11/30/2026 - 06:17:10: [nom.amxx] Loaded 25 active maps from addons/amxmodx/configs/maps.ini.
+L 11/30/2026 - 06:35:10: [mapchooser.amxx] Vote: Voting for the nextmap started
+L 11/30/2026 - 06:35:25: [mapchooser.amxx] Vote: Voting for the nextmap finished. The nextmap will be cs_backalley
+L 11/30/2026 - 06:37:19: -------- Mapchange to cs_backalley --------
+L 11/30/2026 - 06:37:19: [nom.amxx] Loaded 25 active maps from addons/amxmodx/configs/maps.ini.
+L 11/30/2026 - 06:55:18: [mapchooser.amxx] Vote: Voting for the nextmap started
+L 11/30/2026 - 06:55:33: [mapchooser.amxx] Vote: Voting for the nextmap finished. The nextmap will be cs_militia
+L 11/30/2026 - 06:57:27: -------- Mapchange to cs_militia --------
+L 11/30/2026 - 06:57:27: [nom.amxx] Loaded 25 active maps from addons/amxmodx/configs/maps.ini.
+L 11/30/2026 - 07:15:26: [mapchooser.amxx] Vote: Voting for the nextmap started
+L 11/30/2026 - 07:15:41: [mapchooser.amxx] Vote: Voting for the nextmap finished. The nextmap will be de_train
+L 11/30/2026 - 07:17:35: -------- Mapchange to de_train --------
+L 11/30/2026 - 07:17:35: [nom.amxx] Loaded 25 active maps from addons/amxmodx/configs/maps.ini.
+L 11/30/2026 - 07:35:34: [mapchooser.amxx] Vote: Voting for the nextmap started
+L 11/30/2026 - 07:35:49: [mapchooser.amxx] Vote: Voting for the nextmap finished. The nextmap will be de_c4
+L 11/30/2026 - 07:37:43: -------- Mapchange to de_c4 --------
+L 11/30/2026 - 07:37:44: [nom.amxx] Loaded 25 active maps from addons/amxmodx/configs/maps.ini.
+L 11/30/2026 - 07:55:43: [mapchooser.amxx] Vote: Voting for the nextmap started
+L 11/30/2026 - 07:55:58: [mapchooser.amxx] Vote: Voting for the nextmap finished. The nextmap will be de_airstrip
+L 11/30/2026 - 07:57:52: -------- Mapchange to de_airstrip --------
+L 11/30/2026 - 07:57:52: [nom.amxx] Loaded 25 active maps from addons/amxmodx/configs/maps.ini.
+L 11/30/2026 - 08:15:51: [mapchooser.amxx] Vote: Voting for the nextmap started
+L 11/30/2026 - 08:16:06: [mapchooser.amxx] Vote: Voting for the nextmap finished. The nextmap will be cs_havana
+L 11/30/2026 - 08:18:00: -------- Mapchange to cs_havana --------
+L 11/30/2026 - 08:18:00: [nom.amxx] Loaded 25 active maps from addons/amxmodx/configs/maps.ini.
+L 11/30/2026 - 08:35:59: [mapchooser.amxx] Vote: Voting for the nextmap started
+L 11/30/2026 - 08:36:14: [mapchooser.amxx] Vote: Voting for the nextmap finished. The nextmap will be de_chateau
+L 11/30/2026 - 08:38:08: -------- Mapchange to de_chateau --------
+L 11/30/2026 - 08:38:08: [nom.amxx] Loaded 25 active maps from addons/amxmodx/configs/maps.ini.
+L 11/30/2026 - 08:56:08: [mapchooser.amxx] Vote: Voting for the nextmap started
+L 11/30/2026 - 08:56:23: [mapchooser.amxx] Vote: Voting for the nextmap finished. The nextmap will be de_aztec
+L 11/30/2026 - 08:58:17: -------- Mapchange to de_aztec --------
+L 11/30/2026 - 08:58:17: [nom.amxx] Loaded 25 active maps from addons/amxmodx/configs/maps.ini.
+L 11/30/2026 - 09:16:16: [mapchooser.amxx] Vote: Voting for the nextmap started
+L 11/30/2026 - 09:16:31: [mapchooser.amxx] Vote: Voting for the nextmap finished. The nextmap will be as_oilrig
+L 11/30/2026 - 09:18:25: -------- Mapchange to as_oilrig --------
+L 11/30/2026 - 09:18:25: [nom.amxx] Loaded 25 active maps from addons/amxmodx/configs/maps.ini.
+L 11/30/2026 - 09:36:24: [mapchooser.amxx] Vote: Voting for the nextmap started
+L 11/30/2026 - 09:36:39: [mapchooser.amxx] Vote: Voting for the nextmap finished. The nextmap will be cs_siege
+L 11/30/2026 - 09:38:33: -------- Mapchange to cs_siege --------
+L 11/30/2026 - 09:38:33: [nom.amxx] Loaded 25 active maps from addons/amxmodx/configs/maps.ini.
+L 11/30/2026 - 09:56:32: [mapchooser.amxx] Vote: Voting for the nextmap started
+L 11/30/2026 - 09:56:47: [mapchooser.amxx] Vote: Voting for the nextmap finished. The nextmap will be de_cbble
+L 11/30/2026 - 09:58:41: -------- Mapchange to de_cbble --------
+L 11/30/2026 - 09:58:42: [nom.amxx] Loaded 25 active maps from addons/amxmodx/configs/maps.ini.
+L 11/30/2026 - 10:16:41: [mapchooser.amxx] Vote: Voting for the nextmap started
+L 11/30/2026 - 10:16:56: [mapchooser.amxx] Vote: Voting for the nextmap finished. The nextmap will be de_dust
+L 11/30/2026 - 10:18:50: -------- Mapchange to de_dust --------
+L 11/30/2026 - 10:18:50: [nom.amxx] Loaded 25 active maps from addons/amxmodx/configs/maps.ini.
+L 11/30/2026 - 10:36:49: [mapchooser.amxx] Vote: Voting for the nextmap started
+L 11/30/2026 - 10:37:04: [mapchooser.amxx] Vote: Voting for the nextmap finished. The nextmap will be cs_747
+L 11/30/2026 - 10:38:58: -------- Mapchange to cs_747 --------
+L 11/30/2026 - 10:38:58: [nom.amxx] Loaded 25 active maps from addons/amxmodx/configs/maps.ini.
+L 11/30/2026 - 10:56:57: [mapchooser.amxx] Vote: Voting for the nextmap started
+L 11/30/2026 - 10:57:12: [mapchooser.amxx] Vote: Voting for the nextmap finished. The nextmap will be de_prodigy
+L 11/30/2026 - 10:59:06: -------- Mapchange to de_prodigy --------
+L 11/30/2026 - 10:59:06: [nom.amxx] Loaded 25 active maps from addons/amxmodx/configs/maps.ini.
+L 11/30/2026 - 11:17:06: [mapchooser.amxx] Vote: Voting for the nextmap started
+L 11/30/2026 - 11:17:21: [mapchooser.amxx] Vote: Voting for the nextmap finished. The nextmap will be cs_assault
+L 11/30/2026 - 11:19:15: -------- Mapchange to cs_assault --------
+L 11/30/2026 - 11:19:15: [nom.amxx] Loaded 25 active maps from addons/amxmodx/configs/maps.ini.
+L 11/30/2026 - 11:37:14: [mapchooser.amxx] Vote: Voting for the nextmap started
+L 11/30/2026 - 11:37:29: [mapchooser.amxx] Vote: Voting for the nextmap finished. The nextmap will be cs_office
+L 11/30/2026 - 11:39:23: -------- Mapchange to cs_office --------
+L 11/30/2026 - 11:39:23: [nom.amxx] Loaded 25 active maps from addons/amxmodx/configs/maps.ini.
+L 11/30/2026 - 11:57:22: [mapchooser.amxx] Vote: Voting for the nextmap started
+L 11/30/2026 - 11:57:37: [mapchooser.amxx] Vote: Voting for the nextmap finished. The nextmap will be cs_italy
+L 11/30/2026 - 11:59:31: -------- Mapchange to cs_italy --------
+L 11/30/2026 - 11:59:31: [nom.amxx] Loaded 25 active maps from addons/amxmodx/configs/maps.ini.
+L 11/30/2026 - 12:17:31: [mapchooser.amxx] Vote: Voting for the nextmap started
+L 11/30/2026 - 12:17:46: [mapchooser.amxx] Vote: Voting for the nextmap finished. The nextmap will be cs_backalley
+L 11/30/2026 - 12:19:40: -------- Mapchange to cs_backalley --------
+L 11/30/2026 - 12:19:40: [nom.amxx] Loaded 25 active maps from addons/amxmodx/configs/maps.ini.
+L 11/30/2026 - 12:37:39: [mapchooser.amxx] Vote: Voting for the nextmap started
+L 11/30/2026 - 12:37:54: [mapchooser.amxx] Vote: Voting for the nextmap finished. The nextmap will be cs_militia
+L 11/30/2026 - 12:39:48: -------- Mapchange to cs_militia --------
+L 11/30/2026 - 12:39:48: [nom.amxx] Loaded 25 active maps from addons/amxmodx/configs/maps.ini.
+L 11/30/2026 - 12:57:47: [mapchooser.amxx] Vote: Voting for the nextmap started
+L 11/30/2026 - 12:58:02: [mapchooser.amxx] Vote: Voting for the nextmap finished. The nextmap will be de_train
+L 11/30/2026 - 12:59:56: -------- Mapchange to de_train --------
+L 11/30/2026 - 12:59:56: [nom.amxx] Loaded 25 active maps from addons/amxmodx/configs/maps.ini.
+L 11/30/2026 - 13:17:56: [mapchooser.amxx] Vote: Voting for the nextmap started
+L 11/30/2026 - 13:18:11: [mapchooser.amxx] Vote: Voting for the nextmap finished. The nextmap will be de_c4
+L 11/30/2026 - 13:20:05: -------- Mapchange to de_c4 --------
+L 11/30/2026 - 13:20:05: [nom.amxx] Loaded 25 active maps from addons/amxmodx/configs/maps.ini.
+L 11/30/2026 - 13:38:04: [mapchooser.amxx] Vote: Voting for the nextmap started
+L 11/30/2026 - 13:38:19: [mapchooser.amxx] Vote: Voting for the nextmap finished. The nextmap will be de_airstrip
+L 11/30/2026 - 13:40:13: -------- Mapchange to de_airstrip --------
+L 11/30/2026 - 13:40:13: [nom.amxx] Loaded 25 active maps from addons/amxmodx/configs/maps.ini.
+L 11/30/2026 - 13:58:12: [mapchooser.amxx] Vote: Voting for the nextmap started
+L 11/30/2026 - 13:58:27: [mapchooser.amxx] Vote: Voting for the nextmap finished. The nextmap will be cs_havana
+L 11/30/2026 - 14:00:21: -------- Mapchange to cs_havana --------
+L 11/30/2026 - 14:00:21: [nom.amxx] Loaded 25 active maps from addons/amxmodx/configs/maps.ini.
+L 11/30/2026 - 14:18:21: [mapchooser.amxx] Vote: Voting for the nextmap started
+L 11/30/2026 - 14:18:36: [mapchooser.amxx] Vote: Voting for the nextmap finished. The nextmap will be de_chateau
+L 11/30/2026 - 14:20:30: -------- Mapchange to de_chateau --------
+L 11/30/2026 - 14:20:30: [nom.amxx] Loaded 25 active maps from addons/amxmodx/configs/maps.ini.
+L 11/30/2026 - 14:38:29: [mapchooser.amxx] Vote: Voting for the nextmap started
+L 11/30/2026 - 14:38:44: [mapchooser.amxx] Vote: Voting for the nextmap finished. The nextmap will be de_aztec
+L 11/30/2026 - 14:40:38: -------- Mapchange to de_aztec --------
+L 11/30/2026 - 14:40:38: [nom.amxx] Loaded 25 active maps from addons/amxmodx/configs/maps.ini.
+L 11/30/2026 - 14:58:37: [mapchooser.amxx] Vote: Voting for the nextmap started
+L 11/30/2026 - 14:58:52: [mapchooser.amxx] Vote: Voting for the nextmap finished. The nextmap will be as_oilrig
+L 11/30/2026 - 15:00:46: -------- Mapchange to as_oilrig --------
+L 11/30/2026 - 15:00:46: [nom.amxx] Loaded 25 active maps from addons/amxmodx/configs/maps.ini.
+L 11/30/2026 - 15:18:45: [mapchooser.amxx] Vote: Voting for the nextmap started
+L 11/30/2026 - 15:19:01: [mapchooser.amxx] Vote: Voting for the nextmap finished. The nextmap will be cs_siege
+L 11/30/2026 - 15:20:54: -------- Mapchange to cs_siege --------
+L 11/30/2026 - 15:20:55: [nom.amxx] Loaded 25 active maps from addons/amxmodx/configs/maps.ini.
+L 11/30/2026 - 15:38:54: [mapchooser.amxx] Vote: Voting for the nextmap started
+L 11/30/2026 - 15:39:09: [mapchooser.amxx] Vote: Voting for the nextmap finished. The nextmap will be de_cbble
+L 11/30/2026 - 15:41:03: -------- Mapchange to de_cbble --------
+L 11/30/2026 - 15:41:03: [nom.amxx] Loaded 25 active maps from addons/amxmodx/configs/maps.ini.
+L 11/30/2026 - 15:59:02: [mapchooser.amxx] Vote: Voting for the nextmap started
+L 11/30/2026 - 15:59:17: [mapchooser.amxx] Vote: Voting for the nextmap finished. The nextmap will be de_dust
+L 11/30/2026 - 16:01:11: -------- Mapchange to de_dust --------
+L 11/30/2026 - 16:01:11: [nom.amxx] Loaded 25 active maps from addons/amxmodx/configs/maps.ini.
+L 11/30/2026 - 16:19:10: [mapchooser.amxx] Vote: Voting for the nextmap started
+L 11/30/2026 - 16:19:25: [mapchooser.amxx] Vote: Voting for the nextmap finished. The nextmap will be cs_747
+L 11/30/2026 - 16:21:19: -------- Mapchange to cs_747 --------
+L 11/30/2026 - 16:21:19: [nom.amxx] Loaded 25 active maps from addons/amxmodx/configs/maps.ini.
+L 11/30/2026 - 16:39:19: [mapchooser.amxx] Vote: Voting for the nextmap started
+L 11/30/2026 - 16:39:34: [mapchooser.amxx] Vote: Voting for the nextmap finished. The nextmap will be de_prodigy
+L 11/30/2026 - 16:41:28: -------- Mapchange to de_prodigy --------
+L 11/30/2026 - 16:41:28: [nom.amxx] Loaded 25 active maps from addons/amxmodx/configs/maps.ini.
+L 11/30/2026 - 16:59:27: [mapchooser.amxx] Vote: Voting for the nextmap started
+L 11/30/2026 - 16:59:42: [mapchooser.amxx] Vote: Voting for the nextmap finished. The nextmap will be cs_assault
+L 11/30/2026 - 17:01:36: -------- Mapchange to cs_assault --------
+L 11/30/2026 - 17:01:36: [nom.amxx] Loaded 25 active maps from addons/amxmodx/configs/maps.ini.
+L 11/30/2026 - 17:19:35: [mapchooser.amxx] Vote: Voting for the nextmap started
+L 11/30/2026 - 17:19:50: [mapchooser.amxx] Vote: Voting for the nextmap finished. The nextmap will be cs_office
+L 11/30/2026 - 17:21:44: -------- Mapchange to cs_office --------
+L 11/30/2026 - 17:21:44: [nom.amxx] Loaded 25 active maps from addons/amxmodx/configs/maps.ini.
+L 11/30/2026 - 17:39:43: [mapchooser.amxx] Vote: Voting for the nextmap started
+L 11/30/2026 - 17:39:59: [mapchooser.amxx] Vote: Voting for the nextmap finished. The nextmap will be cs_italy
+L 11/30/2026 - 17:41:52: -------- Mapchange to cs_italy --------
+L 11/30/2026 - 17:41:53: [nom.amxx] Loaded 25 active maps from addons/amxmodx/configs/maps.ini.
+L 11/30/2026 - 17:59:52: [mapchooser.amxx] Vote: Voting for the nextmap started
+L 11/30/2026 - 18:00:07: [mapchooser.amxx] Vote: Voting for the nextmap finished. The nextmap will be cs_backalley
+L 11/30/2026 - 18:02:01: -------- Mapchange to cs_backalley --------
+L 11/30/2026 - 18:02:01: [nom.amxx] Loaded 25 active maps from addons/amxmodx/configs/maps.ini.
+L 11/30/2026 - 18:20:00: [mapchooser.amxx] Vote: Voting for the nextmap started
+L 11/30/2026 - 18:20:15: [mapchooser.amxx] Vote: Voting for the nextmap finished. The nextmap will be cs_militia
+L 11/30/2026 - 18:22:09: -------- Mapchange to cs_militia --------
+L 11/30/2026 - 18:22:09: [nom.amxx] Loaded 25 active maps from addons/amxmodx/configs/maps.ini.
+L 11/30/2026 - 18:40:08: [mapchooser.amxx] Vote: Voting for the nextmap started
+L 11/30/2026 - 18:40:23: [mapchooser.amxx] Vote: Voting for the nextmap finished. The nextmap will be de_train
+L 11/30/2026 - 18:42:17: -------- Mapchange to de_train --------
+L 11/30/2026 - 18:42:18: [nom.amxx] Loaded 25 active maps from addons/amxmodx/configs/maps.ini.
+L 11/30/2026 - 19:00:17: [mapchooser.amxx] Vote: Voting for the nextmap started
+L 11/30/2026 - 19:00:32: [mapchooser.amxx] Vote: Voting for the nextmap finished. The nextmap will be de_c4
+L 11/30/2026 - 19:02:26: -------- Mapchange to de_c4 --------
+L 11/30/2026 - 19:02:26: [nom.amxx] Loaded 25 active maps from addons/amxmodx/configs/maps.ini.
+L 11/30/2026 - 19:20:25: [mapchooser.amxx] Vote: Voting for the nextmap started
+L 11/30/2026 - 19:20:40: [mapchooser.amxx] Vote: Voting for the nextmap finished. The nextmap will be de_airstrip
+L 11/30/2026 - 19:22:34: -------- Mapchange to de_airstrip --------
+L 11/30/2026 - 19:22:34: [nom.amxx] Loaded 25 active maps from addons/amxmodx/configs/maps.ini.
+L 11/30/2026 - 19:40:33: [mapchooser.amxx] Vote: Voting for the nextmap started
+L 11/30/2026 - 19:40:48: [mapchooser.amxx] Vote: Voting for the nextmap finished. The nextmap will be cs_havana
+L 11/30/2026 - 19:42:42: -------- Mapchange to cs_havana --------
+L 11/30/2026 - 19:42:42: [nom.amxx] Loaded 25 active maps from addons/amxmodx/configs/maps.ini.
+L 11/30/2026 - 20:00:42: [mapchooser.amxx] Vote: Voting for the nextmap started
+L 11/30/2026 - 20:00:57: [mapchooser.amxx] Vote: Voting for the nextmap finished. The nextmap will be de_chateau
+L 11/30/2026 - 20:02:51: -------- Mapchange to de_chateau --------
+L 11/30/2026 - 20:02:51: [nom.amxx] Loaded 25 active maps from addons/amxmodx/configs/maps.ini.
+L 11/30/2026 - 20:20:50: [mapchooser.amxx] Vote: Voting for the nextmap started
+L 11/30/2026 - 20:21:05: [mapchooser.amxx] Vote: Voting for the nextmap finished. The nextmap will be de_aztec
+L 11/30/2026 - 20:22:59: -------- Mapchange to de_aztec --------
+L 11/30/2026 - 20:22:59: [nom.amxx] Loaded 25 active maps from addons/amxmodx/configs/maps.ini.
+L 11/30/2026 - 20:40:58: [mapchooser.amxx] Vote: Voting for the nextmap started
+L 11/30/2026 - 20:41:13: [mapchooser.amxx] Vote: Voting for the nextmap finished. The nextmap will be as_oilrig
+L 11/30/2026 - 20:43:07: -------- Mapchange to as_oilrig --------
+L 11/30/2026 - 20:43:07: [nom.amxx] Loaded 25 active maps from addons/amxmodx/configs/maps.ini.
+L 11/30/2026 - 21:01:07: [mapchooser.amxx] Vote: Voting for the nextmap started
+L 11/30/2026 - 21:01:22: [mapchooser.amxx] Vote: Voting for the nextmap finished. The nextmap will be cs_siege
+L 11/30/2026 - 21:03:16: -------- Mapchange to cs_siege --------
+L 11/30/2026 - 21:03:16: [nom.amxx] Loaded 25 active maps from addons/amxmodx/configs/maps.ini.
+L 11/30/2026 - 21:21:15: [mapchooser.amxx] Vote: Voting for the nextmap started
+L 11/30/2026 - 21:21:30: [mapchooser.amxx] Vote: Voting for the nextmap finished. The nextmap will be de_cbble
+L 11/30/2026 - 21:23:24: -------- Mapchange to de_cbble --------
+L 11/30/2026 - 21:23:24: [nom.amxx] Loaded 25 active maps from addons/amxmodx/configs/maps.ini.
+L 11/30/2026 - 21:41:23: [mapchooser.amxx] Vote: Voting for the nextmap started
+L 11/30/2026 - 21:41:38: [mapchooser.amxx] Vote: Voting for the nextmap finished. The nextmap will be de_dust
+L 11/30/2026 - 21:43:32: -------- Mapchange to de_dust --------
+L 11/30/2026 - 21:43:32: [nom.amxx] Loaded 25 active maps from addons/amxmodx/configs/maps.ini.
+L 11/30/2026 - 22:01:32: [mapchooser.amxx] Vote: Voting for the nextmap started
+L 11/30/2026 - 22:01:47: [mapchooser.amxx] Vote: Voting for the nextmap finished. The nextmap will be cs_747
+L 11/30/2026 - 22:03:41: -------- Mapchange to cs_747 --------
+L 11/30/2026 - 22:03:41: [nom.amxx] Loaded 25 active maps from addons/amxmodx/configs/maps.ini.
+L 11/30/2026 - 22:21:40: [mapchooser.amxx] Vote: Voting for the nextmap started
+L 11/30/2026 - 22:21:55: [mapchooser.amxx] Vote: Voting for the nextmap finished. The nextmap will be de_prodigy
+L 11/30/2026 - 22:23:49: -------- Mapchange to de_prodigy --------
+L 11/30/2026 - 22:27:43: GameConfig CRC computed engine=E9E42234 (/home/container/engine_i486.so)
+L 11/30/2026 - 22:27:43: GameConfig CRC computed server=09101E8B (/home/container/cstrike/dlls/cs.so)
+L 11/30/2026 - 22:27:43: GameConfig CRC mismatch for game "*" section "*" library "engine" platform "<unknown>" expected ???????? got E9E42234
+L 11/30/2026 - 22:27:43: GameConfig CRC mismatch for game "*" section "*" library "engine" platform "linux" expected 48E4E4D5 got E9E42234
+L 11/30/2026 - 22:27:43: GameConfig CRC mismatch for game "*" section "*" library "engine" platform "<unknown>" expected ???????? got E9E42234
+L 11/30/2026 - 22:27:43: -------- Mapchange to de_dust2 --------
+L 11/30/2026 - 22:27:43: GameConfig CRC mismatch for game "*" section "*" library "server" platform "<unknown>" expected ???????? got 09101E8B
+L 11/30/2026 - 22:27:44: [AMXX] Failed to open dictionary file: cstrike/addons/amxmodx/data/lang/rmlang.txt
+L 11/30/2026 - 22:28:15: [admin.amxx] Login: "ᴀʟᴇᴊ | 愛<1><STEAM_0:0:5635930><>" became an admin (account "STEAM_0:0:5635930") (access "abcdefghijklmnopqrstuv") (address "38.137.179.10")
+L 11/30/2026 - 22:35:06: [admin.amxx] Login: "ᴀʟᴇᴊ | 愛<2><STEAM_0:0:5635930><>" became an admin (account "STEAM_0:0:5635930") (access "abcdefghijklmnopqrstuv") (address "38.137.179.10")
+L 11/30/2026 - 22:36:40: [plmenu.amxx] Cmd: "ᴀʟᴇᴊ | 愛<2><STEAM_0:0:5635930><>" slap with 0 damage "ᴀʟᴇᴊ | 愛<2><STEAM_0:0:5635930><>"
+L 11/30/2026 - 22:36:43: [plmenu.amxx] Cmd: "ᴀʟᴇᴊ | 愛<2><STEAM_0:0:5635930><>" slay "ᴀʟᴇᴊ | 愛<2><STEAM_0:0:5635930><>"
+L 11/30/2026 - 22:55:43: [mapchooser.amxx] Vote: Voting for the nextmap started
+L 11/30/2026 - 22:55:59: [mapchooser.amxx] Vote: Voting for the nextmap finished. The nextmap will be de_airstrip
+L 11/30/2026 - 22:57:53: -------- Mapchange to de_airstrip --------
+L 11/30/2026 - 22:57:53: [AMXX] Failed to open dictionary file: cstrike/addons/amxmodx/data/lang/rmlang.txt
+L 11/30/2026 - 22:57:53: [admin.amxx] Login: "ᴀʟᴇᴊ | 愛<2><STEAM_0:0:5635930><>" became an admin (account "STEAM_0:0:5635930") (access "abcdefghijklmnopqrstuv") (address "38.137.179.10")
+L 11/30/2026 - 23:15:52: [mapchooser.amxx] Vote: Voting for the nextmap started
+L 11/30/2026 - 23:16:07: [mapchooser.amxx] Vote: Voting for the nextmap finished. The nextmap will be cs_havana
+L 11/30/2026 - 23:18:01: -------- Mapchange to cs_havana --------
+L 11/30/2026 - 23:18:01: [AMXX] Failed to open dictionary file: cstrike/addons/amxmodx/data/lang/rmlang.txt
+L 11/30/2026 - 23:18:01: [admin.amxx] Login: "ᴀʟᴇᴊ | 愛<2><STEAM_0:0:5635930><>" became an admin (account "STEAM_0:0:5635930") (access "abcdefghijklmnopqrstuv") (address "38.137.179.10")
+L 11/30/2026 - 23:28:02: GameConfig CRC computed engine=E9E42234 (/home/container/engine_i486.so)
+L 11/30/2026 - 23:28:02: GameConfig CRC computed server=09101E8B (/home/container/cstrike/dlls/cs.so)
+L 11/30/2026 - 23:28:02: GameConfig CRC mismatch for game "*" section "*" library "engine" platform "<unknown>" expected ???????? got E9E42234
+L 11/30/2026 - 23:28:02: GameConfig CRC mismatch for game "*" section "*" library "engine" platform "linux" expected 48E4E4D5 got E9E42234
+L 11/30/2026 - 23:28:02: GameConfig CRC mismatch for game "*" section "*" library "engine" platform "<unknown>" expected ???????? got E9E42234
+L 11/30/2026 - 23:28:02: -------- Mapchange to de_dust2 --------
+L 11/30/2026 - 23:28:02: GameConfig CRC mismatch for game "*" section "*" library "server" platform "<unknown>" expected ???????? got 09101E8B
+L 11/30/2026 - 23:28:02: [AMXX] Failed to open dictionary file: cstrike/addons/amxmodx/data/lang/rmlang.txt
+L 11/30/2026 - 23:28:19: [admin.amxx] Login: "ᴀʟᴇᴊ | 愛<10><STEAM_0:0:5635930><>" became an admin (account "STEAM_0:0:5635930") (access "abcdefghijklmnopqrstuv") (address "38.137.179.10")
+L 11/30/2026 - 23:28:52: [admincmd.amxx] Cmd: "ᴀʟᴇᴊ | 愛<10><STEAM_0:0:5635930><>" set cvar (name "sv_restart") (value "1")
+L 11/30/2026 - 23:29:34: [admincmd.amxx] Cmd: "ᴀʟᴇᴊ | 愛<10><STEAM_0:0:5635930><>" set cvar (name "sv_restart") (value "1")
+L 11/30/2026 - 23:30:02: [admincmd.amxx] Cmd: "ᴀʟᴇᴊ | 愛<10><STEAM_0:0:5635930><>" set cvar (name "sv_airaccelerate") (value "999999")
+L 11/30/2026 - 23:30:07: [admincmd.amxx] Cmd: "ᴀʟᴇᴊ | 愛<10><STEAM_0:0:5635930><>" set cvar (name "sv_gravity") (value "400")
+L 11/30/2026 - 23:33:06: GameConfig CRC computed engine=E9E42234 (/home/container/engine_i486.so)
+L 11/30/2026 - 23:33:06: GameConfig CRC computed server=09101E8B (/home/container/cstrike/dlls/cs.so)
+L 11/30/2026 - 23:33:06: GameConfig CRC mismatch for game "*" section "*" library "engine" platform "<unknown>" expected ???????? got E9E42234
+L 11/30/2026 - 23:33:06: GameConfig CRC mismatch for game "*" section "*" library "engine" platform "linux" expected 48E4E4D5 got E9E42234
+L 11/30/2026 - 23:33:06: GameConfig CRC mismatch for game "*" section "*" library "engine" platform "<unknown>" expected ???????? got E9E42234
+L 11/30/2026 - 23:33:06: -------- Mapchange to de_dust2 --------
+L 11/30/2026 - 23:33:06: GameConfig CRC mismatch for game "*" section "*" library "server" platform "<unknown>" expected ???????? got 09101E8B
+L 11/30/2026 - 23:33:06: [AMXX] Failed to open dictionary file: cstrike/addons/amxmodx/data/lang/rmlang.txt
+L 11/30/2026 - 23:33:10: [admin.amxx] Login: "ᴀʟᴇᴊ | 愛<1><STEAM_0:0:5635930><>" became an admin (account "STEAM_0:0:5635930") (access "abcdefghijklmnopqrstuv") (address "38.137.179.10")
+L 11/30/2026 - 23:48:58: [adminchat.amxx] Chat: "ᴀʟᴇᴊ | 愛<1><STEAM_0:0:5635930><>" tsay "hola"
+L 11/30/2026 - 23:49:02: [adminchat.amxx] Chat: "ᴀʟᴇᴊ | 愛<1><STEAM_0:0:5635930><>" tsay "hola"
+L 11/30/2026 - 23:49:07: [adminchat.amxx] Chat: "ᴀʟᴇᴊ | 愛<1><STEAM_0:0:5635930><>" tsay "holaa"
+L 11/30/2026 - 23:49:11: [adminchat.amxx] Chat: "ᴀʟᴇᴊ | 愛<1><STEAM_0:0:5635930><>" tsay "a"
+L 11/30/2026 - 23:49:19: [adminchat.amxx] Chat: "ᴀʟᴇᴊ | 愛<1><STEAM_0:0:5635930><>" tsay "HOLA CHAT"
+L 11/30/2026 - 23:50:09: [admincmd.amxx] Cmd: "ᴀʟᴇᴊ | 愛<1><STEAM_0:0:5635930><>" set cvar (name "sv_restart") (value "1")
+L 11/30/2026 - 23:57:44: [admin.amxx] Login: "ᴀʟᴇᴊ | 愛<12><STEAM_0:0:5635930><>" became an admin (account "STEAM_0:0:5635930") (access "abcdefghijklmnopqrstuv") (address "38.137.179.10")

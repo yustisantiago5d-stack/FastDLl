@@ -1,0 +1,310 @@
+L 12/01/2026 - 00:03:11: [CSTRIKE] Non-player entity 0 out of range
+L 12/01/2026 - 00:03:11: [AMXX] Run time error 10 (plugin "refill_ammo.amxx") (native "cs_set_weapon_ammo") - debug not enabled!
+L 12/01/2026 - 00:03:11: [AMXX] To enable debug mode, add "debug" after the plugin name in plugins.ini (without quotes).
+L 12/01/2026 - 00:19:24: Start of error session.
+L 12/01/2026 - 00:19:24: Info (map "de_dust2") (file "addons/amxmodx/logs/error_20261201.log")
+L 12/01/2026 - 00:19:24: [AMXX] Plugin file open error (plugin "amx_exec")
+L 12/01/2026 - 00:19:24: [AMXX] Plugin file open error (plugin "Reset")
+L 12/01/2026 - 00:19:24: [AMXX] Plugin file open error (plugin "loading_music2.amxx")
+L 12/01/2026 - 00:22:34: Start of error session.
+L 12/01/2026 - 00:22:34: Info (map "de_dust2") (file "addons/amxmodx/logs/error_20261201.log")
+L 12/01/2026 - 00:22:34: [AMXX] Plugin file open error (plugin "amx_exec")
+L 12/01/2026 - 00:22:34: [AMXX] Plugin file open error (plugin "Reset")
+L 12/01/2026 - 00:23:55: Start of error session.
+L 12/01/2026 - 00:23:55: Info (map "de_dust2") (file "addons/amxmodx/logs/error_20261201.log")
+L 12/01/2026 - 00:23:55: [AMXX] Plugin file open error (plugin "amx_exec")
+L 12/01/2026 - 00:23:55: [AMXX] Plugin file open error (plugin "Reset")
+L 12/01/2026 - 00:24:50: Start of error session.
+L 12/01/2026 - 00:24:50: Info (map "de_dust2") (file "addons/amxmodx/logs/error_20261201.log")
+L 12/01/2026 - 00:24:50: [AMXX] Plugin file open error (plugin "amx_exec")
+L 12/01/2026 - 00:24:50: [AMXX] Plugin file open error (plugin "Reset")
+L 12/01/2026 - 00:26:30: Start of error session.
+L 12/01/2026 - 00:26:30: Info (map "de_dust2") (file "addons/amxmodx/logs/error_20261201.log")
+L 12/01/2026 - 00:26:30: [AMXX] Plugin file open error (plugin "amx_exec")
+L 12/01/2026 - 00:26:30: [AMXX] Plugin file open error (plugin "Reset")
+L 12/01/2026 - 00:27:20: Start of error session.
+L 12/01/2026 - 00:27:20: Info (map "de_dust2") (file "addons/amxmodx/logs/error_20261201.log")
+L 12/01/2026 - 00:27:20: [AMXX] Plugin file open error (plugin "amx_exec")
+L 12/01/2026 - 00:27:20: [AMXX] Plugin file open error (plugin "Reset")
+L 12/01/2026 - 00:41:26: Start of error session.
+L 12/01/2026 - 00:41:26: Info (map "de_dust2") (file "addons/amxmodx/logs/error_20261201.log")
+L 12/01/2026 - 00:41:26: [AMXX] Plugin file open error (plugin "amx_exec")
+L 12/01/2026 - 00:41:26: [AMXX] Plugin file open error (plugin "Reset")
+L 12/01/2026 - 00:50:50: Start of error session.
+L 12/01/2026 - 00:50:50: Info (map "de_dust2") (file "addons/amxmodx/logs/error_20261201.log")
+L 12/01/2026 - 00:50:50: [AMXX] Plugin file open error (plugin "amx_exec")
+L 12/01/2026 - 00:50:50: [AMXX] Plugin file open error (plugin "Reset")
+L 12/01/2026 - 01:21:09: Start of error session.
+L 12/01/2026 - 01:21:09: Info (map "de_airstrip") (file "addons/amxmodx/logs/error_20261201.log")
+L 12/01/2026 - 01:21:09: [AMXX] Plugin file open error (plugin "amx_exec")
+L 12/01/2026 - 01:21:09: [AMXX] Plugin file open error (plugin "Reset")
+L 12/01/2026 - 01:41:27: Start of error session.
+L 12/01/2026 - 01:41:27: Info (map "cs_havana") (file "addons/amxmodx/logs/error_20261201.log")
+L 12/01/2026 - 01:41:27: [AMXX] Plugin file open error (plugin "amx_exec")
+L 12/01/2026 - 01:41:27: [AMXX] Plugin file open error (plugin "Reset")
+L 12/01/2026 - 02:01:45: Start of error session.
+L 12/01/2026 - 02:01:45: Info (map "de_chateau") (file "addons/amxmodx/logs/error_20261201.log")
+L 12/01/2026 - 02:01:45: [AMXX] Plugin file open error (plugin "amx_exec")
+L 12/01/2026 - 02:01:45: [AMXX] Plugin file open error (plugin "Reset")
+L 12/01/2026 - 02:22:03: Start of error session.
+L 12/01/2026 - 02:22:03: Info (map "de_aztec") (file "addons/amxmodx/logs/error_20261201.log")
+L 12/01/2026 - 02:22:03: [AMXX] Plugin file open error (plugin "amx_exec")
+L 12/01/2026 - 02:22:03: [AMXX] Plugin file open error (plugin "Reset")
+L 12/01/2026 - 02:42:21: Start of error session.
+L 12/01/2026 - 02:42:21: Info (map "as_oilrig") (file "addons/amxmodx/logs/error_20261201.log")
+L 12/01/2026 - 02:42:21: [AMXX] Plugin file open error (plugin "amx_exec")
+L 12/01/2026 - 02:42:21: [AMXX] Plugin file open error (plugin "Reset")
+L 12/01/2026 - 03:02:39: Start of error session.
+L 12/01/2026 - 03:02:39: Info (map "cs_siege") (file "addons/amxmodx/logs/error_20261201.log")
+L 12/01/2026 - 03:02:39: [AMXX] Plugin file open error (plugin "amx_exec")
+L 12/01/2026 - 03:02:39: [AMXX] Plugin file open error (plugin "Reset")
+L 12/01/2026 - 03:22:57: Start of error session.
+L 12/01/2026 - 03:22:57: Info (map "de_cbble") (file "addons/amxmodx/logs/error_20261201.log")
+L 12/01/2026 - 03:22:57: [AMXX] Plugin file open error (plugin "amx_exec")
+L 12/01/2026 - 03:22:57: [AMXX] Plugin file open error (plugin "Reset")
+L 12/01/2026 - 03:43:15: Start of error session.
+L 12/01/2026 - 03:43:15: Info (map "de_dust") (file "addons/amxmodx/logs/error_20261201.log")
+L 12/01/2026 - 03:43:15: [AMXX] Plugin file open error (plugin "amx_exec")
+L 12/01/2026 - 03:43:15: [AMXX] Plugin file open error (plugin "Reset")
+L 12/01/2026 - 04:03:33: Start of error session.
+L 12/01/2026 - 04:03:33: Info (map "cs_747") (file "addons/amxmodx/logs/error_20261201.log")
+L 12/01/2026 - 04:03:33: [AMXX] Plugin file open error (plugin "amx_exec")
+L 12/01/2026 - 04:03:33: [AMXX] Plugin file open error (plugin "Reset")
+L 12/01/2026 - 04:23:51: Start of error session.
+L 12/01/2026 - 04:23:51: Info (map "de_prodigy") (file "addons/amxmodx/logs/error_20261201.log")
+L 12/01/2026 - 04:23:51: [AMXX] Plugin file open error (plugin "amx_exec")
+L 12/01/2026 - 04:23:51: [AMXX] Plugin file open error (plugin "Reset")
+L 12/01/2026 - 04:44:09: Start of error session.
+L 12/01/2026 - 04:44:09: Info (map "cs_assault") (file "addons/amxmodx/logs/error_20261201.log")
+L 12/01/2026 - 04:44:09: [AMXX] Plugin file open error (plugin "amx_exec")
+L 12/01/2026 - 04:44:09: [AMXX] Plugin file open error (plugin "Reset")
+L 12/01/2026 - 05:04:27: Start of error session.
+L 12/01/2026 - 05:04:27: Info (map "cs_office") (file "addons/amxmodx/logs/error_20261201.log")
+L 12/01/2026 - 05:04:27: [AMXX] Plugin file open error (plugin "amx_exec")
+L 12/01/2026 - 05:04:27: [AMXX] Plugin file open error (plugin "Reset")
+L 12/01/2026 - 05:24:45: Start of error session.
+L 12/01/2026 - 05:24:45: Info (map "cs_italy") (file "addons/amxmodx/logs/error_20261201.log")
+L 12/01/2026 - 05:24:45: [AMXX] Plugin file open error (plugin "amx_exec")
+L 12/01/2026 - 05:24:45: [AMXX] Plugin file open error (plugin "Reset")
+L 12/01/2026 - 05:45:03: Start of error session.
+L 12/01/2026 - 05:45:03: Info (map "cs_backalley") (file "addons/amxmodx/logs/error_20261201.log")
+L 12/01/2026 - 05:45:03: [AMXX] Plugin file open error (plugin "amx_exec")
+L 12/01/2026 - 05:45:03: [AMXX] Plugin file open error (plugin "Reset")
+L 12/01/2026 - 06:05:21: Start of error session.
+L 12/01/2026 - 06:05:21: Info (map "cs_militia") (file "addons/amxmodx/logs/error_20261201.log")
+L 12/01/2026 - 06:05:21: [AMXX] Plugin file open error (plugin "amx_exec")
+L 12/01/2026 - 06:05:21: [AMXX] Plugin file open error (plugin "Reset")
+L 12/01/2026 - 06:25:39: Start of error session.
+L 12/01/2026 - 06:25:39: Info (map "de_train") (file "addons/amxmodx/logs/error_20261201.log")
+L 12/01/2026 - 06:25:39: [AMXX] Plugin file open error (plugin "amx_exec")
+L 12/01/2026 - 06:25:39: [AMXX] Plugin file open error (plugin "Reset")
+L 12/01/2026 - 06:39:04: [CSTRIKE] Non-player entity 0 out of range
+L 12/01/2026 - 06:39:04: [AMXX] Run time error 10 (plugin "refill_ammo.amxx") (native "cs_set_weapon_ammo") - debug not enabled!
+L 12/01/2026 - 06:39:04: [AMXX] To enable debug mode, add "debug" after the plugin name in plugins.ini (without quotes).
+L 12/01/2026 - 06:45:57: Start of error session.
+L 12/01/2026 - 06:45:57: Info (map "de_c4") (file "addons/amxmodx/logs/error_20261201.log")
+L 12/01/2026 - 06:45:57: [AMXX] Plugin file open error (plugin "amx_exec")
+L 12/01/2026 - 06:45:57: [AMXX] Plugin file open error (plugin "Reset")
+L 12/01/2026 - 07:06:16: Start of error session.
+L 12/01/2026 - 07:06:16: Info (map "de_airstrip") (file "addons/amxmodx/logs/error_20261201.log")
+L 12/01/2026 - 07:06:16: [AMXX] Plugin file open error (plugin "amx_exec")
+L 12/01/2026 - 07:06:16: [AMXX] Plugin file open error (plugin "Reset")
+L 12/01/2026 - 07:26:34: Start of error session.
+L 12/01/2026 - 07:26:34: Info (map "cs_havana") (file "addons/amxmodx/logs/error_20261201.log")
+L 12/01/2026 - 07:26:34: [AMXX] Plugin file open error (plugin "amx_exec")
+L 12/01/2026 - 07:26:34: [AMXX] Plugin file open error (plugin "Reset")
+L 12/01/2026 - 07:46:52: Start of error session.
+L 12/01/2026 - 07:46:52: Info (map "de_chateau") (file "addons/amxmodx/logs/error_20261201.log")
+L 12/01/2026 - 07:46:52: [AMXX] Plugin file open error (plugin "amx_exec")
+L 12/01/2026 - 07:46:52: [AMXX] Plugin file open error (plugin "Reset")
+L 12/01/2026 - 08:07:10: Start of error session.
+L 12/01/2026 - 08:07:10: Info (map "de_aztec") (file "addons/amxmodx/logs/error_20261201.log")
+L 12/01/2026 - 08:07:10: [AMXX] Plugin file open error (plugin "amx_exec")
+L 12/01/2026 - 08:07:10: [AMXX] Plugin file open error (plugin "Reset")
+L 12/01/2026 - 08:27:28: Start of error session.
+L 12/01/2026 - 08:27:28: Info (map "as_oilrig") (file "addons/amxmodx/logs/error_20261201.log")
+L 12/01/2026 - 08:27:28: [AMXX] Plugin file open error (plugin "amx_exec")
+L 12/01/2026 - 08:27:28: [AMXX] Plugin file open error (plugin "Reset")
+L 12/01/2026 - 08:47:46: Start of error session.
+L 12/01/2026 - 08:47:46: Info (map "cs_siege") (file "addons/amxmodx/logs/error_20261201.log")
+L 12/01/2026 - 08:47:46: [AMXX] Plugin file open error (plugin "amx_exec")
+L 12/01/2026 - 08:47:46: [AMXX] Plugin file open error (plugin "Reset")
+L 12/01/2026 - 09:08:04: Start of error session.
+L 12/01/2026 - 09:08:04: Info (map "de_cbble") (file "addons/amxmodx/logs/error_20261201.log")
+L 12/01/2026 - 09:08:04: [AMXX] Plugin file open error (plugin "amx_exec")
+L 12/01/2026 - 09:08:04: [AMXX] Plugin file open error (plugin "Reset")
+L 12/01/2026 - 09:28:22: Start of error session.
+L 12/01/2026 - 09:28:22: Info (map "de_dust") (file "addons/amxmodx/logs/error_20261201.log")
+L 12/01/2026 - 09:28:22: [AMXX] Plugin file open error (plugin "amx_exec")
+L 12/01/2026 - 09:28:22: [AMXX] Plugin file open error (plugin "Reset")
+L 12/01/2026 - 09:48:40: Start of error session.
+L 12/01/2026 - 09:48:40: Info (map "cs_747") (file "addons/amxmodx/logs/error_20261201.log")
+L 12/01/2026 - 09:48:40: [AMXX] Plugin file open error (plugin "amx_exec")
+L 12/01/2026 - 09:48:40: [AMXX] Plugin file open error (plugin "Reset")
+L 12/01/2026 - 10:08:58: Start of error session.
+L 12/01/2026 - 10:08:58: Info (map "de_prodigy") (file "addons/amxmodx/logs/error_20261201.log")
+L 12/01/2026 - 10:08:58: [AMXX] Plugin file open error (plugin "amx_exec")
+L 12/01/2026 - 10:08:58: [AMXX] Plugin file open error (plugin "Reset")
+L 12/01/2026 - 10:29:16: Start of error session.
+L 12/01/2026 - 10:29:16: Info (map "cs_assault") (file "addons/amxmodx/logs/error_20261201.log")
+L 12/01/2026 - 10:29:16: [AMXX] Plugin file open error (plugin "amx_exec")
+L 12/01/2026 - 10:29:16: [AMXX] Plugin file open error (plugin "Reset")
+L 12/01/2026 - 10:49:34: Start of error session.
+L 12/01/2026 - 10:49:34: Info (map "cs_office") (file "addons/amxmodx/logs/error_20261201.log")
+L 12/01/2026 - 10:49:34: [AMXX] Plugin file open error (plugin "amx_exec")
+L 12/01/2026 - 10:49:34: [AMXX] Plugin file open error (plugin "Reset")
+L 12/01/2026 - 11:09:52: Start of error session.
+L 12/01/2026 - 11:09:52: Info (map "cs_italy") (file "addons/amxmodx/logs/error_20261201.log")
+L 12/01/2026 - 11:09:52: [AMXX] Plugin file open error (plugin "amx_exec")
+L 12/01/2026 - 11:09:52: [AMXX] Plugin file open error (plugin "Reset")
+L 12/01/2026 - 11:30:10: Start of error session.
+L 12/01/2026 - 11:30:10: Info (map "cs_backalley") (file "addons/amxmodx/logs/error_20261201.log")
+L 12/01/2026 - 11:30:10: [AMXX] Plugin file open error (plugin "amx_exec")
+L 12/01/2026 - 11:30:10: [AMXX] Plugin file open error (plugin "Reset")
+L 12/01/2026 - 11:50:28: Start of error session.
+L 12/01/2026 - 11:50:28: Info (map "cs_militia") (file "addons/amxmodx/logs/error_20261201.log")
+L 12/01/2026 - 11:50:28: [AMXX] Plugin file open error (plugin "amx_exec")
+L 12/01/2026 - 11:50:28: [AMXX] Plugin file open error (plugin "Reset")
+L 12/01/2026 - 12:10:46: Start of error session.
+L 12/01/2026 - 12:10:46: Info (map "de_train") (file "addons/amxmodx/logs/error_20261201.log")
+L 12/01/2026 - 12:10:46: [AMXX] Plugin file open error (plugin "amx_exec")
+L 12/01/2026 - 12:10:46: [AMXX] Plugin file open error (plugin "Reset")
+L 12/01/2026 - 12:31:04: Start of error session.
+L 12/01/2026 - 12:31:04: Info (map "de_c4") (file "addons/amxmodx/logs/error_20261201.log")
+L 12/01/2026 - 12:31:04: [AMXX] Plugin file open error (plugin "amx_exec")
+L 12/01/2026 - 12:31:04: [AMXX] Plugin file open error (plugin "Reset")
+L 12/01/2026 - 12:51:22: Start of error session.
+L 12/01/2026 - 12:51:22: Info (map "de_airstrip") (file "addons/amxmodx/logs/error_20261201.log")
+L 12/01/2026 - 12:51:22: [AMXX] Plugin file open error (plugin "amx_exec")
+L 12/01/2026 - 12:51:22: [AMXX] Plugin file open error (plugin "Reset")
+L 12/01/2026 - 13:11:41: Start of error session.
+L 12/01/2026 - 13:11:41: Info (map "cs_havana") (file "addons/amxmodx/logs/error_20261201.log")
+L 12/01/2026 - 13:11:41: [AMXX] Plugin file open error (plugin "amx_exec")
+L 12/01/2026 - 13:11:41: [AMXX] Plugin file open error (plugin "Reset")
+L 12/01/2026 - 13:31:59: Start of error session.
+L 12/01/2026 - 13:31:59: Info (map "de_chateau") (file "addons/amxmodx/logs/error_20261201.log")
+L 12/01/2026 - 13:31:59: [AMXX] Plugin file open error (plugin "amx_exec")
+L 12/01/2026 - 13:31:59: [AMXX] Plugin file open error (plugin "Reset")
+L 12/01/2026 - 13:52:17: Start of error session.
+L 12/01/2026 - 13:52:17: Info (map "de_aztec") (file "addons/amxmodx/logs/error_20261201.log")
+L 12/01/2026 - 13:52:17: [AMXX] Plugin file open error (plugin "amx_exec")
+L 12/01/2026 - 13:52:17: [AMXX] Plugin file open error (plugin "Reset")
+L 12/01/2026 - 14:12:35: Start of error session.
+L 12/01/2026 - 14:12:35: Info (map "as_oilrig") (file "addons/amxmodx/logs/error_20261201.log")
+L 12/01/2026 - 14:12:35: [AMXX] Plugin file open error (plugin "amx_exec")
+L 12/01/2026 - 14:12:35: [AMXX] Plugin file open error (plugin "Reset")
+L 12/01/2026 - 14:32:53: Start of error session.
+L 12/01/2026 - 14:32:53: Info (map "cs_siege") (file "addons/amxmodx/logs/error_20261201.log")
+L 12/01/2026 - 14:32:53: [AMXX] Plugin file open error (plugin "amx_exec")
+L 12/01/2026 - 14:32:53: [AMXX] Plugin file open error (plugin "Reset")
+L 12/01/2026 - 14:53:11: Start of error session.
+L 12/01/2026 - 14:53:11: Info (map "de_cbble") (file "addons/amxmodx/logs/error_20261201.log")
+L 12/01/2026 - 14:53:11: [AMXX] Plugin file open error (plugin "amx_exec")
+L 12/01/2026 - 14:53:11: [AMXX] Plugin file open error (plugin "Reset")
+L 12/01/2026 - 15:13:29: Start of error session.
+L 12/01/2026 - 15:13:29: Info (map "de_dust") (file "addons/amxmodx/logs/error_20261201.log")
+L 12/01/2026 - 15:13:29: [AMXX] Plugin file open error (plugin "amx_exec")
+L 12/01/2026 - 15:13:29: [AMXX] Plugin file open error (plugin "Reset")
+L 12/01/2026 - 15:33:47: Start of error session.
+L 12/01/2026 - 15:33:47: Info (map "cs_747") (file "addons/amxmodx/logs/error_20261201.log")
+L 12/01/2026 - 15:33:47: [AMXX] Plugin file open error (plugin "amx_exec")
+L 12/01/2026 - 15:33:47: [AMXX] Plugin file open error (plugin "Reset")
+L 12/01/2026 - 15:54:05: Start of error session.
+L 12/01/2026 - 15:54:05: Info (map "de_prodigy") (file "addons/amxmodx/logs/error_20261201.log")
+L 12/01/2026 - 15:54:05: [AMXX] Plugin file open error (plugin "amx_exec")
+L 12/01/2026 - 15:54:05: [AMXX] Plugin file open error (plugin "Reset")
+L 12/01/2026 - 16:14:23: Start of error session.
+L 12/01/2026 - 16:14:23: Info (map "cs_assault") (file "addons/amxmodx/logs/error_20261201.log")
+L 12/01/2026 - 16:14:23: [AMXX] Plugin file open error (plugin "amx_exec")
+L 12/01/2026 - 16:14:23: [AMXX] Plugin file open error (plugin "Reset")
+L 12/01/2026 - 16:34:41: Start of error session.
+L 12/01/2026 - 16:34:41: Info (map "cs_office") (file "addons/amxmodx/logs/error_20261201.log")
+L 12/01/2026 - 16:34:41: [AMXX] Plugin file open error (plugin "amx_exec")
+L 12/01/2026 - 16:34:41: [AMXX] Plugin file open error (plugin "Reset")
+L 12/01/2026 - 16:54:59: Start of error session.
+L 12/01/2026 - 16:54:59: Info (map "cs_italy") (file "addons/amxmodx/logs/error_20261201.log")
+L 12/01/2026 - 16:54:59: [AMXX] Plugin file open error (plugin "amx_exec")
+L 12/01/2026 - 16:54:59: [AMXX] Plugin file open error (plugin "Reset")
+L 12/01/2026 - 17:15:17: Start of error session.
+L 12/01/2026 - 17:15:17: Info (map "cs_backalley") (file "addons/amxmodx/logs/error_20261201.log")
+L 12/01/2026 - 17:15:17: [AMXX] Plugin file open error (plugin "amx_exec")
+L 12/01/2026 - 17:15:17: [AMXX] Plugin file open error (plugin "Reset")
+L 12/01/2026 - 17:35:35: Start of error session.
+L 12/01/2026 - 17:35:35: Info (map "cs_militia") (file "addons/amxmodx/logs/error_20261201.log")
+L 12/01/2026 - 17:35:35: [AMXX] Plugin file open error (plugin "amx_exec")
+L 12/01/2026 - 17:35:35: [AMXX] Plugin file open error (plugin "Reset")
+L 12/01/2026 - 17:55:53: Start of error session.
+L 12/01/2026 - 17:55:53: Info (map "de_train") (file "addons/amxmodx/logs/error_20261201.log")
+L 12/01/2026 - 17:55:53: [AMXX] Plugin file open error (plugin "amx_exec")
+L 12/01/2026 - 17:55:53: [AMXX] Plugin file open error (plugin "Reset")
+L 12/01/2026 - 18:16:11: Start of error session.
+L 12/01/2026 - 18:16:11: Info (map "de_c4") (file "addons/amxmodx/logs/error_20261201.log")
+L 12/01/2026 - 18:16:11: [AMXX] Plugin file open error (plugin "amx_exec")
+L 12/01/2026 - 18:16:11: [AMXX] Plugin file open error (plugin "Reset")
+L 12/01/2026 - 18:36:29: Start of error session.
+L 12/01/2026 - 18:36:29: Info (map "de_airstrip") (file "addons/amxmodx/logs/error_20261201.log")
+L 12/01/2026 - 18:36:29: [AMXX] Plugin file open error (plugin "amx_exec")
+L 12/01/2026 - 18:36:29: [AMXX] Plugin file open error (plugin "Reset")
+L 12/01/2026 - 18:56:47: Start of error session.
+L 12/01/2026 - 18:56:47: Info (map "de_piranesi") (file "addons/amxmodx/logs/error_20261201.log")
+L 12/01/2026 - 18:56:47: [AMXX] Plugin file open error (plugin "amx_exec")
+L 12/01/2026 - 18:56:47: [AMXX] Plugin file open error (plugin "Reset")
+L 12/01/2026 - 19:17:05: Start of error session.
+L 12/01/2026 - 19:17:05: Info (map "de_chateau") (file "addons/amxmodx/logs/error_20261201.log")
+L 12/01/2026 - 19:17:05: [AMXX] Plugin file open error (plugin "amx_exec")
+L 12/01/2026 - 19:17:05: [AMXX] Plugin file open error (plugin "Reset")
+L 12/01/2026 - 19:37:23: Start of error session.
+L 12/01/2026 - 19:37:23: Info (map "de_aztec") (file "addons/amxmodx/logs/error_20261201.log")
+L 12/01/2026 - 19:37:23: [AMXX] Plugin file open error (plugin "amx_exec")
+L 12/01/2026 - 19:37:23: [AMXX] Plugin file open error (plugin "Reset")
+L 12/01/2026 - 19:57:41: Start of error session.
+L 12/01/2026 - 19:57:41: Info (map "as_oilrig") (file "addons/amxmodx/logs/error_20261201.log")
+L 12/01/2026 - 19:57:41: [AMXX] Plugin file open error (plugin "amx_exec")
+L 12/01/2026 - 19:57:41: [AMXX] Plugin file open error (plugin "Reset")
+L 12/01/2026 - 20:17:59: Start of error session.
+L 12/01/2026 - 20:17:59: Info (map "cs_siege") (file "addons/amxmodx/logs/error_20261201.log")
+L 12/01/2026 - 20:17:59: [AMXX] Plugin file open error (plugin "amx_exec")
+L 12/01/2026 - 20:17:59: [AMXX] Plugin file open error (plugin "Reset")
+L 12/01/2026 - 20:38:17: Start of error session.
+L 12/01/2026 - 20:38:17: Info (map "de_cbble") (file "addons/amxmodx/logs/error_20261201.log")
+L 12/01/2026 - 20:38:17: [AMXX] Plugin file open error (plugin "amx_exec")
+L 12/01/2026 - 20:38:17: [AMXX] Plugin file open error (plugin "Reset")
+L 12/01/2026 - 20:58:35: Start of error session.
+L 12/01/2026 - 20:58:35: Info (map "de_dust") (file "addons/amxmodx/logs/error_20261201.log")
+L 12/01/2026 - 20:58:35: [AMXX] Plugin file open error (plugin "amx_exec")
+L 12/01/2026 - 20:58:35: [AMXX] Plugin file open error (plugin "Reset")
+L 12/01/2026 - 21:18:53: Start of error session.
+L 12/01/2026 - 21:18:53: Info (map "cs_747") (file "addons/amxmodx/logs/error_20261201.log")
+L 12/01/2026 - 21:18:53: [AMXX] Plugin file open error (plugin "amx_exec")
+L 12/01/2026 - 21:18:53: [AMXX] Plugin file open error (plugin "Reset")
+L 12/01/2026 - 21:39:11: Start of error session.
+L 12/01/2026 - 21:39:11: Info (map "de_prodigy") (file "addons/amxmodx/logs/error_20261201.log")
+L 12/01/2026 - 21:39:11: [AMXX] Plugin file open error (plugin "amx_exec")
+L 12/01/2026 - 21:39:11: [AMXX] Plugin file open error (plugin "Reset")
+L 12/01/2026 - 21:59:29: Start of error session.
+L 12/01/2026 - 21:59:29: Info (map "cs_assault") (file "addons/amxmodx/logs/error_20261201.log")
+L 12/01/2026 - 21:59:29: [AMXX] Plugin file open error (plugin "amx_exec")
+L 12/01/2026 - 21:59:29: [AMXX] Plugin file open error (plugin "Reset")
+L 12/01/2026 - 22:19:47: Start of error session.
+L 12/01/2026 - 22:19:47: Info (map "cs_office") (file "addons/amxmodx/logs/error_20261201.log")
+L 12/01/2026 - 22:19:47: [AMXX] Plugin file open error (plugin "amx_exec")
+L 12/01/2026 - 22:19:47: [AMXX] Plugin file open error (plugin "Reset")
+L 12/01/2026 - 22:40:05: Start of error session.
+L 12/01/2026 - 22:40:05: Info (map "cs_italy") (file "addons/amxmodx/logs/error_20261201.log")
+L 12/01/2026 - 22:40:05: [AMXX] Plugin file open error (plugin "amx_exec")
+L 12/01/2026 - 22:40:05: [AMXX] Plugin file open error (plugin "Reset")
+L 12/01/2026 - 23:00:23: Start of error session.
+L 12/01/2026 - 23:00:23: Info (map "cs_backalley") (file "addons/amxmodx/logs/error_20261201.log")
+L 12/01/2026 - 23:00:23: [AMXX] Plugin file open error (plugin "amx_exec")
+L 12/01/2026 - 23:00:23: [AMXX] Plugin file open error (plugin "Reset")
+L 12/01/2026 - 23:20:42: Start of error session.
+L 12/01/2026 - 23:20:42: Info (map "cs_militia") (file "addons/amxmodx/logs/error_20261201.log")
+L 12/01/2026 - 23:20:42: [AMXX] Plugin file open error (plugin "amx_exec")
+L 12/01/2026 - 23:20:42: [AMXX] Plugin file open error (plugin "Reset")
+L 12/01/2026 - 23:41:00: Start of error session.
+L 12/01/2026 - 23:41:00: Info (map "de_train") (file "addons/amxmodx/logs/error_20261201.log")
+L 12/01/2026 - 23:41:00: [AMXX] Plugin file open error (plugin "amx_exec")
+L 12/01/2026 - 23:41:00: [AMXX] Plugin file open error (plugin "Reset")
+L 12/01/2026 - 23:57:06: [CSTRIKE] Non-player entity 0 out of range
+L 12/01/2026 - 23:57:06: [AMXX] Run time error 10 (plugin "refill_ammo.amxx") (native "cs_set_weapon_ammo") - debug not enabled!
+L 12/01/2026 - 23:57:06: [AMXX] To enable debug mode, add "debug" after the plugin name in plugins.ini (without quotes).

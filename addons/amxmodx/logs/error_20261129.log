@@ -1,0 +1,206 @@
+L 11/29/2026 - 01:49:35: Start of error session.
+L 11/29/2026 - 01:49:35: Info (map "aim_ak-colt") (file "addons/amxmodx/logs/error_20261129.log")
+L 11/29/2026 - 01:49:35: Player 1 is not in game.
+L 11/29/2026 - 01:49:35: [AMXX] Run time error 10 (plugin "pluginmenu.amxx") (native "menu_display") - debug not enabled!
+L 11/29/2026 - 01:49:35: [AMXX] To enable debug mode, add "debug" after the plugin name in plugins.ini (without quotes).
+L 11/29/2026 - 03:53:07: Start of error session.
+L 11/29/2026 - 03:53:07: Info (map "de_dust2") (file "addons/amxmodx/logs/error_20261129.log")
+L 11/29/2026 - 03:53:07: [AMXX] Plugin file open error (plugin "amx_exec")
+L 11/29/2026 - 04:01:28: Start of error session.
+L 11/29/2026 - 04:01:28: Info (map "de_aztec") (file "addons/amxmodx/logs/error_20261129.log")
+L 11/29/2026 - 04:01:28: [AMXX] Plugin file open error (plugin "amx_exec")
+L 11/29/2026 - 04:05:09: Start of error session.
+L 11/29/2026 - 04:05:09: Info (map "de_dust2") (file "addons/amxmodx/logs/error_20261129.log")
+L 11/29/2026 - 04:05:09: [AMXX] Plugin file open error (plugin "amx_exec")
+L 11/29/2026 - 04:10:19: Start of error session.
+L 11/29/2026 - 04:10:19: Info (map "de_vertigo") (file "addons/amxmodx/logs/error_20261129.log")
+L 11/29/2026 - 04:10:19: [AMXX] Plugin file open error (plugin "amx_exec")
+L 11/29/2026 - 04:13:55: Start of error session.
+L 11/29/2026 - 04:13:55: Info (map "de_inferno") (file "addons/amxmodx/logs/error_20261129.log")
+L 11/29/2026 - 04:13:55: [AMXX] Plugin file open error (plugin "amx_exec")
+L 11/29/2026 - 04:19:10: Start of error session.
+L 11/29/2026 - 04:19:10: Info (map "de_dust2") (file "addons/amxmodx/logs/error_20261129.log")
+L 11/29/2026 - 04:19:10: [AMXX] Plugin file open error (plugin "amx_exec")
+L 11/29/2026 - 04:22:53: Start of error session.
+L 11/29/2026 - 04:22:53: Info (map "de_prodigy") (file "addons/amxmodx/logs/error_20261129.log")
+L 11/29/2026 - 04:22:53: [AMXX] Plugin file open error (plugin "amx_exec")
+L 11/29/2026 - 04:43:01: Start of error session.
+L 11/29/2026 - 04:43:01: Info (map "cs_havana") (file "addons/amxmodx/logs/error_20261129.log")
+L 11/29/2026 - 04:43:01: [AMXX] Plugin file open error (plugin "amx_exec")
+L 11/29/2026 - 05:03:10: Start of error session.
+L 11/29/2026 - 05:03:10: Info (map "de_chateau") (file "addons/amxmodx/logs/error_20261129.log")
+L 11/29/2026 - 05:03:10: [AMXX] Plugin file open error (plugin "amx_exec")
+L 11/29/2026 - 05:23:18: Start of error session.
+L 11/29/2026 - 05:23:18: Info (map "de_aztec") (file "addons/amxmodx/logs/error_20261129.log")
+L 11/29/2026 - 05:23:18: [AMXX] Plugin file open error (plugin "amx_exec")
+L 11/29/2026 - 05:43:26: Start of error session.
+L 11/29/2026 - 05:43:26: Info (map "as_oilrig") (file "addons/amxmodx/logs/error_20261129.log")
+L 11/29/2026 - 05:43:26: [AMXX] Plugin file open error (plugin "amx_exec")
+L 11/29/2026 - 06:03:35: Start of error session.
+L 11/29/2026 - 06:03:35: Info (map "cs_siege") (file "addons/amxmodx/logs/error_20261129.log")
+L 11/29/2026 - 06:03:35: [AMXX] Plugin file open error (plugin "amx_exec")
+L 11/29/2026 - 06:23:43: Start of error session.
+L 11/29/2026 - 06:23:43: Info (map "de_cbble") (file "addons/amxmodx/logs/error_20261129.log")
+L 11/29/2026 - 06:23:43: [AMXX] Plugin file open error (plugin "amx_exec")
+L 11/29/2026 - 06:43:51: Start of error session.
+L 11/29/2026 - 06:43:51: Info (map "de_dust") (file "addons/amxmodx/logs/error_20261129.log")
+L 11/29/2026 - 06:43:51: [AMXX] Plugin file open error (plugin "amx_exec")
+L 11/29/2026 - 07:04:00: Start of error session.
+L 11/29/2026 - 07:04:00: Info (map "cs_747") (file "addons/amxmodx/logs/error_20261129.log")
+L 11/29/2026 - 07:04:00: [AMXX] Plugin file open error (plugin "amx_exec")
+L 11/29/2026 - 07:24:08: Start of error session.
+L 11/29/2026 - 07:24:08: Info (map "de_prodigy") (file "addons/amxmodx/logs/error_20261129.log")
+L 11/29/2026 - 07:24:08: [AMXX] Plugin file open error (plugin "amx_exec")
+L 11/29/2026 - 07:44:16: Start of error session.
+L 11/29/2026 - 07:44:16: Info (map "cs_assault") (file "addons/amxmodx/logs/error_20261129.log")
+L 11/29/2026 - 07:44:16: [AMXX] Plugin file open error (plugin "amx_exec")
+L 11/29/2026 - 08:04:24: Start of error session.
+L 11/29/2026 - 08:04:24: Info (map "cs_office") (file "addons/amxmodx/logs/error_20261129.log")
+L 11/29/2026 - 08:04:24: [AMXX] Plugin file open error (plugin "amx_exec")
+L 11/29/2026 - 08:24:33: Start of error session.
+L 11/29/2026 - 08:24:33: Info (map "cs_italy") (file "addons/amxmodx/logs/error_20261129.log")
+L 11/29/2026 - 08:24:33: [AMXX] Plugin file open error (plugin "amx_exec")
+L 11/29/2026 - 08:44:41: Start of error session.
+L 11/29/2026 - 08:44:41: Info (map "cs_backalley") (file "addons/amxmodx/logs/error_20261129.log")
+L 11/29/2026 - 08:44:41: [AMXX] Plugin file open error (plugin "amx_exec")
+L 11/29/2026 - 09:04:49: Start of error session.
+L 11/29/2026 - 09:04:49: Info (map "cs_militia") (file "addons/amxmodx/logs/error_20261129.log")
+L 11/29/2026 - 09:04:49: [AMXX] Plugin file open error (plugin "amx_exec")
+L 11/29/2026 - 09:24:58: Start of error session.
+L 11/29/2026 - 09:24:58: Info (map "de_train") (file "addons/amxmodx/logs/error_20261129.log")
+L 11/29/2026 - 09:24:58: [AMXX] Plugin file open error (plugin "amx_exec")
+L 11/29/2026 - 09:45:06: Start of error session.
+L 11/29/2026 - 09:45:06: Info (map "de_c4") (file "addons/amxmodx/logs/error_20261129.log")
+L 11/29/2026 - 09:45:06: [AMXX] Plugin file open error (plugin "amx_exec")
+L 11/29/2026 - 10:05:14: Start of error session.
+L 11/29/2026 - 10:05:14: Info (map "de_airstrip") (file "addons/amxmodx/logs/error_20261129.log")
+L 11/29/2026 - 10:05:14: [AMXX] Plugin file open error (plugin "amx_exec")
+L 11/29/2026 - 10:25:23: Start of error session.
+L 11/29/2026 - 10:25:23: Info (map "cs_havana") (file "addons/amxmodx/logs/error_20261129.log")
+L 11/29/2026 - 10:25:23: [AMXX] Plugin file open error (plugin "amx_exec")
+L 11/29/2026 - 10:45:31: Start of error session.
+L 11/29/2026 - 10:45:31: Info (map "de_chateau") (file "addons/amxmodx/logs/error_20261129.log")
+L 11/29/2026 - 10:45:31: [AMXX] Plugin file open error (plugin "amx_exec")
+L 11/29/2026 - 11:05:39: Start of error session.
+L 11/29/2026 - 11:05:39: Info (map "de_aztec") (file "addons/amxmodx/logs/error_20261129.log")
+L 11/29/2026 - 11:05:39: [AMXX] Plugin file open error (plugin "amx_exec")
+L 11/29/2026 - 11:25:48: Start of error session.
+L 11/29/2026 - 11:25:48: Info (map "as_oilrig") (file "addons/amxmodx/logs/error_20261129.log")
+L 11/29/2026 - 11:25:48: [AMXX] Plugin file open error (plugin "amx_exec")
+L 11/29/2026 - 11:45:56: Start of error session.
+L 11/29/2026 - 11:45:56: Info (map "cs_siege") (file "addons/amxmodx/logs/error_20261129.log")
+L 11/29/2026 - 11:45:56: [AMXX] Plugin file open error (plugin "amx_exec")
+L 11/29/2026 - 12:06:04: Start of error session.
+L 11/29/2026 - 12:06:04: Info (map "de_cbble") (file "addons/amxmodx/logs/error_20261129.log")
+L 11/29/2026 - 12:06:04: [AMXX] Plugin file open error (plugin "amx_exec")
+L 11/29/2026 - 12:26:13: Start of error session.
+L 11/29/2026 - 12:26:13: Info (map "de_dust") (file "addons/amxmodx/logs/error_20261129.log")
+L 11/29/2026 - 12:26:13: [AMXX] Plugin file open error (plugin "amx_exec")
+L 11/29/2026 - 12:46:21: Start of error session.
+L 11/29/2026 - 12:46:21: Info (map "cs_747") (file "addons/amxmodx/logs/error_20261129.log")
+L 11/29/2026 - 12:46:21: [AMXX] Plugin file open error (plugin "amx_exec")
+L 11/29/2026 - 13:06:29: Start of error session.
+L 11/29/2026 - 13:06:29: Info (map "de_prodigy") (file "addons/amxmodx/logs/error_20261129.log")
+L 11/29/2026 - 13:06:29: [AMXX] Plugin file open error (plugin "amx_exec")
+L 11/29/2026 - 13:26:37: Start of error session.
+L 11/29/2026 - 13:26:37: Info (map "cs_assault") (file "addons/amxmodx/logs/error_20261129.log")
+L 11/29/2026 - 13:26:37: [AMXX] Plugin file open error (plugin "amx_exec")
+L 11/29/2026 - 13:46:46: Start of error session.
+L 11/29/2026 - 13:46:46: Info (map "cs_office") (file "addons/amxmodx/logs/error_20261129.log")
+L 11/29/2026 - 13:46:46: [AMXX] Plugin file open error (plugin "amx_exec")
+L 11/29/2026 - 14:06:54: Start of error session.
+L 11/29/2026 - 14:06:54: Info (map "cs_italy") (file "addons/amxmodx/logs/error_20261129.log")
+L 11/29/2026 - 14:06:54: [AMXX] Plugin file open error (plugin "amx_exec")
+L 11/29/2026 - 14:27:02: Start of error session.
+L 11/29/2026 - 14:27:02: Info (map "cs_backalley") (file "addons/amxmodx/logs/error_20261129.log")
+L 11/29/2026 - 14:27:02: [AMXX] Plugin file open error (plugin "amx_exec")
+L 11/29/2026 - 14:47:11: Start of error session.
+L 11/29/2026 - 14:47:11: Info (map "cs_militia") (file "addons/amxmodx/logs/error_20261129.log")
+L 11/29/2026 - 14:47:11: [AMXX] Plugin file open error (plugin "amx_exec")
+L 11/29/2026 - 15:07:19: Start of error session.
+L 11/29/2026 - 15:07:19: Info (map "de_train") (file "addons/amxmodx/logs/error_20261129.log")
+L 11/29/2026 - 15:07:19: [AMXX] Plugin file open error (plugin "amx_exec")
+L 11/29/2026 - 15:27:27: Start of error session.
+L 11/29/2026 - 15:27:27: Info (map "de_c4") (file "addons/amxmodx/logs/error_20261129.log")
+L 11/29/2026 - 15:27:27: [AMXX] Plugin file open error (plugin "amx_exec")
+L 11/29/2026 - 15:47:36: Start of error session.
+L 11/29/2026 - 15:47:36: Info (map "de_airstrip") (file "addons/amxmodx/logs/error_20261129.log")
+L 11/29/2026 - 15:47:36: [AMXX] Plugin file open error (plugin "amx_exec")
+L 11/29/2026 - 16:07:44: Start of error session.
+L 11/29/2026 - 16:07:44: Info (map "cs_havana") (file "addons/amxmodx/logs/error_20261129.log")
+L 11/29/2026 - 16:07:44: [AMXX] Plugin file open error (plugin "amx_exec")
+L 11/29/2026 - 16:27:52: Start of error session.
+L 11/29/2026 - 16:27:52: Info (map "de_chateau") (file "addons/amxmodx/logs/error_20261129.log")
+L 11/29/2026 - 16:27:52: [AMXX] Plugin file open error (plugin "amx_exec")
+L 11/29/2026 - 16:48:01: Start of error session.
+L 11/29/2026 - 16:48:01: Info (map "de_aztec") (file "addons/amxmodx/logs/error_20261129.log")
+L 11/29/2026 - 16:48:01: [AMXX] Plugin file open error (plugin "amx_exec")
+L 11/29/2026 - 17:08:09: Start of error session.
+L 11/29/2026 - 17:08:09: Info (map "as_oilrig") (file "addons/amxmodx/logs/error_20261129.log")
+L 11/29/2026 - 17:08:09: [AMXX] Plugin file open error (plugin "amx_exec")
+L 11/29/2026 - 17:28:17: Start of error session.
+L 11/29/2026 - 17:28:17: Info (map "cs_siege") (file "addons/amxmodx/logs/error_20261129.log")
+L 11/29/2026 - 17:28:17: [AMXX] Plugin file open error (plugin "amx_exec")
+L 11/29/2026 - 17:48:26: Start of error session.
+L 11/29/2026 - 17:48:26: Info (map "de_cbble") (file "addons/amxmodx/logs/error_20261129.log")
+L 11/29/2026 - 17:48:26: [AMXX] Plugin file open error (plugin "amx_exec")
+L 11/29/2026 - 18:08:34: Start of error session.
+L 11/29/2026 - 18:08:34: Info (map "de_dust") (file "addons/amxmodx/logs/error_20261129.log")
+L 11/29/2026 - 18:08:34: [AMXX] Plugin file open error (plugin "amx_exec")
+L 11/29/2026 - 18:28:42: Start of error session.
+L 11/29/2026 - 18:28:42: Info (map "cs_747") (file "addons/amxmodx/logs/error_20261129.log")
+L 11/29/2026 - 18:28:42: [AMXX] Plugin file open error (plugin "amx_exec")
+L 11/29/2026 - 18:48:50: Start of error session.
+L 11/29/2026 - 18:48:50: Info (map "de_prodigy") (file "addons/amxmodx/logs/error_20261129.log")
+L 11/29/2026 - 18:48:50: [AMXX] Plugin file open error (plugin "amx_exec")
+L 11/29/2026 - 19:08:59: Start of error session.
+L 11/29/2026 - 19:08:59: Info (map "cs_assault") (file "addons/amxmodx/logs/error_20261129.log")
+L 11/29/2026 - 19:08:59: [AMXX] Plugin file open error (plugin "amx_exec")
+L 11/29/2026 - 19:29:07: Start of error session.
+L 11/29/2026 - 19:29:07: Info (map "cs_office") (file "addons/amxmodx/logs/error_20261129.log")
+L 11/29/2026 - 19:29:07: [AMXX] Plugin file open error (plugin "amx_exec")
+L 11/29/2026 - 19:49:15: Start of error session.
+L 11/29/2026 - 19:49:15: Info (map "cs_italy") (file "addons/amxmodx/logs/error_20261129.log")
+L 11/29/2026 - 19:49:15: [AMXX] Plugin file open error (plugin "amx_exec")
+L 11/29/2026 - 20:09:24: Start of error session.
+L 11/29/2026 - 20:09:24: Info (map "cs_backalley") (file "addons/amxmodx/logs/error_20261129.log")
+L 11/29/2026 - 20:09:24: [AMXX] Plugin file open error (plugin "amx_exec")
+L 11/29/2026 - 20:24:13: Start of error session.
+L 11/29/2026 - 20:24:13: Info (map "de_dust2") (file "addons/amxmodx/logs/error_20261129.log")
+L 11/29/2026 - 20:24:13: [AMXX] Plugin file open error (plugin "amx_exec")
+L 11/29/2026 - 20:25:38: Start of error session.
+L 11/29/2026 - 20:25:38: Info (map "de_dust2") (file "addons/amxmodx/logs/error_20261129.log")
+L 11/29/2026 - 20:25:38: [AMXX] Plugin file open error (plugin "amx_exec")
+L 11/29/2026 - 20:33:09: Start of error session.
+L 11/29/2026 - 20:33:09: Info (map "as_oilrig") (file "addons/amxmodx/logs/error_20261129.log")
+L 11/29/2026 - 20:33:09: [AMXX] Plugin file open error (plugin "amx_exec")
+L 11/29/2026 - 20:53:18: Start of error session.
+L 11/29/2026 - 20:53:18: Info (map "cs_havana") (file "addons/amxmodx/logs/error_20261129.log")
+L 11/29/2026 - 20:53:18: [AMXX] Plugin file open error (plugin "amx_exec")
+L 11/29/2026 - 21:13:26: Start of error session.
+L 11/29/2026 - 21:13:26: Info (map "de_chateau") (file "addons/amxmodx/logs/error_20261129.log")
+L 11/29/2026 - 21:13:26: [AMXX] Plugin file open error (plugin "amx_exec")
+L 11/29/2026 - 21:33:34: Start of error session.
+L 11/29/2026 - 21:33:34: Info (map "de_aztec") (file "addons/amxmodx/logs/error_20261129.log")
+L 11/29/2026 - 21:33:34: [AMXX] Plugin file open error (plugin "amx_exec")
+L 11/29/2026 - 21:53:42: Start of error session.
+L 11/29/2026 - 21:53:42: Info (map "as_oilrig") (file "addons/amxmodx/logs/error_20261129.log")
+L 11/29/2026 - 21:53:42: [AMXX] Plugin file open error (plugin "amx_exec")
+L 11/29/2026 - 22:13:51: Start of error session.
+L 11/29/2026 - 22:13:51: Info (map "cs_siege") (file "addons/amxmodx/logs/error_20261129.log")
+L 11/29/2026 - 22:13:51: [AMXX] Plugin file open error (plugin "amx_exec")
+L 11/29/2026 - 22:33:59: Start of error session.
+L 11/29/2026 - 22:33:59: Info (map "de_cbble") (file "addons/amxmodx/logs/error_20261129.log")
+L 11/29/2026 - 22:33:59: [AMXX] Plugin file open error (plugin "amx_exec")
+L 11/29/2026 - 22:54:07: Start of error session.
+L 11/29/2026 - 22:54:07: Info (map "de_dust") (file "addons/amxmodx/logs/error_20261129.log")
+L 11/29/2026 - 22:54:07: [AMXX] Plugin file open error (plugin "amx_exec")
+L 11/29/2026 - 23:14:16: Start of error session.
+L 11/29/2026 - 23:14:16: Info (map "cs_747") (file "addons/amxmodx/logs/error_20261129.log")
+L 11/29/2026 - 23:14:16: [AMXX] Plugin file open error (plugin "amx_exec")
+L 11/29/2026 - 23:34:24: Start of error session.
+L 11/29/2026 - 23:34:24: Info (map "de_prodigy") (file "addons/amxmodx/logs/error_20261129.log")
+L 11/29/2026 - 23:34:24: [AMXX] Plugin file open error (plugin "amx_exec")
+L 11/29/2026 - 23:54:32: Start of error session.
+L 11/29/2026 - 23:54:32: Info (map "cs_assault") (file "addons/amxmodx/logs/error_20261129.log")
+L 11/29/2026 - 23:54:32: [AMXX] Plugin file open error (plugin "amx_exec")
